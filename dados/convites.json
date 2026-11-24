@@ -1,4 +1,25 @@
 {
+ "CA resultado 4Q26": {
+  "assinatura": "15f16802e67e3178",
+  "data": "2027-02-16",
+  "evento": {
+   "data": "2027-02-16",
+   "empresa": "Carrefour",
+   "evento": "Resultado 4Q26 (estimado)",
+   "extras": {},
+   "hora": null,
+   "periodo": "",
+   "ticker": "CA",
+   "visto_em": "2026-11-24T20:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "722f5faeaed8dd28d400@retail-calendar"
+ },
  "MELI resultado 1Q27": {
   "assinatura": "8d87c7b9a09d5d39",
   "data": "2027-05-06",

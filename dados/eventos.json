@@ -1191,6 +1191,16 @@
     }
   },
   {
+    "ticker": "CA",
+    "empresa": "Carrefour",
+    "evento": "Resultado 4Q26 (estimado)",
+    "data": "2027-02-16",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-11-24T20:53:26Z",
+    "extras": {}
+  },
+  {
     "ticker": "MELI",
     "empresa": "MercadoLibre",
     "evento": "Resultado 4Q26 (estimado)",
