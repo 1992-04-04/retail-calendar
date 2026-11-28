@@ -16,7 +16,7 @@ GitHub Actions (4x/dia)
 Link para assinar:
 
 ```
-https://raw.githubusercontent.com/vncsprttdsz/retail-calendar/main/publico/calendario.ics
+https://raw.githubusercontent.com/1992-04-04/retail-calendar/main/publico/calendario.ics
 ```
 
 ## Configuração
