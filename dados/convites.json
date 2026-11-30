@@ -90,19 +90,38 @@
   "uid": "a42fb22fd3a7ee1de9c9@retail-calendar"
  },
  "MELI resultado 4Q26": {
-  "assinatura": "d7c8f0da9b38c094",
-  "data": "2027-02-24",
+  "assinatura": "3514de5e78d87059",
+  "data": "2027-02-25",
   "evento": {
-   "data": "2027-02-24",
+   "data": "2027-02-25",
    "empresa": "MercadoLibre",
-   "evento": "Resultado 4Q26 (estimado)",
-   "extras": {
-    "fonte": "RI"
-   },
-   "hora": null,
+   "evento": "Resultado 4Q26",
+   "extras": {},
+   "hora": "18:00",
    "periodo": "",
    "ticker": "MELI",
-   "visto_em": "2026-10-26T17:01:06Z"
+   "visto_em": "2026-11-30T23:39:48Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 1,
+  "uid": "d2bbf0586c9036003d64@retail-calendar"
+ },
+ "SE resultado 4Q26": {
+  "assinatura": "8df9c30592d8d4ce",
+  "data": "2027-03-02",
+  "evento": {
+   "data": "2027-03-02",
+   "empresa": "Sea Limited",
+   "evento": "Resultado 4Q26 (estimado)",
+   "extras": {},
+   "hora": null,
+   "periodo": "",
+   "ticker": "SE",
+   "visto_em": "2026-11-30T23:39:48Z"
   },
   "para": [
    "1a7f01c059d8",
@@ -110,6 +129,6 @@
    "eb589560c66d"
   ],
   "sequencia": 0,
-  "uid": "d2bbf0586c9036003d64@retail-calendar"
+  "uid": "e8c6d911f788a132aefb@retail-calendar"
  }
 }
