@@ -1201,6 +1201,31 @@
     "extras": {}
   },
   {
+    "ticker": "ASAI3",
+    "empresa": "ASSAI",
+    "evento": "Resultado 4Q26",
+    "data": "2027-02-18",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-02T20:47:07Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-02 16:15:45"
+    }
+  },
+  {
+    "ticker": "ASAI3",
+    "empresa": "ASSAI",
+    "evento": "Call 4Q26",
+    "data": "2027-02-19",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-02T20:47:07Z",
+    "extras": {
+      "fonte": "RI"
+    }
+  },
+  {
     "ticker": "MELI",
     "empresa": "MercadoLibre",
     "evento": "Resultado 4Q26",
@@ -1221,6 +1246,19 @@
     "extras": {}
   },
   {
+    "ticker": "ASAI3",
+    "empresa": "ASSAI",
+    "evento": "Resultado 1Q27",
+    "data": "2027-05-06",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-02T20:47:07Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-02 16:15:45"
+    }
+  },
+  {
     "ticker": "MELI",
     "empresa": "MercadoLibre",
     "evento": "Resultado 1Q27 (estimado)",
@@ -1230,6 +1268,31 @@
     "visto_em": "2026-10-26T17:01:06Z",
     "extras": {
       "fonte": "RI"
+    }
+  },
+  {
+    "ticker": "ASAI3",
+    "empresa": "ASSAI",
+    "evento": "Call 1Q27",
+    "data": "2027-05-07",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-02T20:47:07Z",
+    "extras": {
+      "fonte": "RI"
+    }
+  },
+  {
+    "ticker": "ASAI3",
+    "empresa": "ASSAI",
+    "evento": "Resultado 2Q27",
+    "data": "2027-08-05",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-02T20:47:07Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-02 16:15:45"
     }
   },
   {
@@ -1245,6 +1308,18 @@
     }
   },
   {
+    "ticker": "ASAI3",
+    "empresa": "ASSAI",
+    "evento": "Call 2Q27",
+    "data": "2027-08-06",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-02T20:47:07Z",
+    "extras": {
+      "fonte": "RI"
+    }
+  },
+  {
     "ticker": "MELI",
     "empresa": "MercadoLibre",
     "evento": "Resultado 3Q27 (estimado)",
@@ -1252,6 +1327,31 @@
     "hora": null,
     "periodo": "",
     "visto_em": "2026-10-26T17:01:06Z",
+    "extras": {
+      "fonte": "RI"
+    }
+  },
+  {
+    "ticker": "ASAI3",
+    "empresa": "ASSAI",
+    "evento": "Resultado 3Q27",
+    "data": "2027-11-11",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-02T20:47:07Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-02 16:15:45"
+    }
+  },
+  {
+    "ticker": "ASAI3",
+    "empresa": "ASSAI",
+    "evento": "Call 3Q27",
+    "data": "2027-11-12",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-02T20:47:07Z",
     "extras": {
       "fonte": "RI"
     }
