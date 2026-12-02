@@ -1,4 +1,192 @@
 {
+ "ASAI3 call 1Q27 dia inteiro": {
+  "assinatura": "808d733e2e1e7048",
+  "data": "2027-05-07",
+  "evento": {
+   "data": "2027-05-07",
+   "empresa": "ASSAI",
+   "evento": "Call 1Q27",
+   "extras": {
+    "fonte": "RI"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "ASAI3",
+   "visto_em": "2026-12-02T20:47:07Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "482bfd93dacddc038546@retail-calendar"
+ },
+ "ASAI3 call 2Q27 dia inteiro": {
+  "assinatura": "40c61fb43543c1b4",
+  "data": "2027-08-06",
+  "evento": {
+   "data": "2027-08-06",
+   "empresa": "ASSAI",
+   "evento": "Call 2Q27",
+   "extras": {
+    "fonte": "RI"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "ASAI3",
+   "visto_em": "2026-12-02T20:47:07Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "8eb70c4a976c00f95f94@retail-calendar"
+ },
+ "ASAI3 call 3Q27 dia inteiro": {
+  "assinatura": "3443740f7598a5c0",
+  "data": "2027-11-12",
+  "evento": {
+   "data": "2027-11-12",
+   "empresa": "ASSAI",
+   "evento": "Call 3Q27",
+   "extras": {
+    "fonte": "RI"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "ASAI3",
+   "visto_em": "2026-12-02T20:47:07Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "4f96f5b4be4013ca266f@retail-calendar"
+ },
+ "ASAI3 call 4Q26 dia inteiro": {
+  "assinatura": "73af04307082a63d",
+  "data": "2027-02-19",
+  "evento": {
+   "data": "2027-02-19",
+   "empresa": "ASSAI",
+   "evento": "Call 4Q26",
+   "extras": {
+    "fonte": "RI"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "ASAI3",
+   "visto_em": "2026-12-02T20:47:07Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "1aa1b257c86ba37abf7c@retail-calendar"
+ },
+ "ASAI3 resultado 1Q27": {
+  "assinatura": "d2e35c29ecefd661",
+  "data": "2027-05-06",
+  "evento": {
+   "data": "2027-05-06",
+   "empresa": "ASSAI",
+   "evento": "Resultado 1Q27",
+   "extras": {
+    "entregue": "2026-12-02 16:15:45",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "ASAI3",
+   "visto_em": "2026-12-02T20:47:07Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "06ece4da22265392331e@retail-calendar"
+ },
+ "ASAI3 resultado 2Q27": {
+  "assinatura": "bb4668489e40dc7d",
+  "data": "2027-08-05",
+  "evento": {
+   "data": "2027-08-05",
+   "empresa": "ASSAI",
+   "evento": "Resultado 2Q27",
+   "extras": {
+    "entregue": "2026-12-02 16:15:45",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "ASAI3",
+   "visto_em": "2026-12-02T20:47:07Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "c56031a9b9da2aba0ccb@retail-calendar"
+ },
+ "ASAI3 resultado 3Q27": {
+  "assinatura": "def98fb900fbb801",
+  "data": "2027-11-11",
+  "evento": {
+   "data": "2027-11-11",
+   "empresa": "ASSAI",
+   "evento": "Resultado 3Q27",
+   "extras": {
+    "entregue": "2026-12-02 16:15:45",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "ASAI3",
+   "visto_em": "2026-12-02T20:47:07Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "7027bf2ad2ce881044c0@retail-calendar"
+ },
+ "ASAI3 resultado 4Q26": {
+  "assinatura": "a6e8952b3a34af75",
+  "data": "2027-02-18",
+  "evento": {
+   "data": "2027-02-18",
+   "empresa": "ASSAI",
+   "evento": "Resultado 4Q26",
+   "extras": {
+    "entregue": "2026-12-02 16:15:45",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "ASAI3",
+   "visto_em": "2026-12-02T20:47:07Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "eaea24570f0bb6b8c1d3@retail-calendar"
+ },
  "CA resultado 4Q26": {
   "assinatura": "15f16802e67e3178",
   "data": "2027-02-16",
