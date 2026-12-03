@@ -208,6 +208,194 @@
   "sequencia": 0,
   "uid": "722f5faeaed8dd28d400@retail-calendar"
  },
+ "LREN3 call 1Q27 dia inteiro": {
+  "assinatura": "01b4c8054b33dba6",
+  "data": "2027-05-07",
+  "evento": {
+   "data": "2027-05-07",
+   "empresa": "LOJAS RENNER",
+   "evento": "Call 1Q27",
+   "extras": {
+    "fonte": "RI"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "LREN3",
+   "visto_em": "2026-12-03T20:47:06Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "eb232028f530546310a3@retail-calendar"
+ },
+ "LREN3 call 2Q27 dia inteiro": {
+  "assinatura": "5d7e73421a02d928",
+  "data": "2027-08-06",
+  "evento": {
+   "data": "2027-08-06",
+   "empresa": "LOJAS RENNER",
+   "evento": "Call 2Q27",
+   "extras": {
+    "fonte": "RI"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "LREN3",
+   "visto_em": "2026-12-03T20:47:06Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "a38b7e340339f3b639a1@retail-calendar"
+ },
+ "LREN3 call 3Q27 dia inteiro": {
+  "assinatura": "5db8adf75ed16b99",
+  "data": "2027-11-05",
+  "evento": {
+   "data": "2027-11-05",
+   "empresa": "LOJAS RENNER",
+   "evento": "Call 3Q27",
+   "extras": {
+    "fonte": "RI"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "LREN3",
+   "visto_em": "2026-12-03T20:47:06Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "92419167250dad71af10@retail-calendar"
+ },
+ "LREN3 call 4Q26 dia inteiro": {
+  "assinatura": "46f97cc280118df8",
+  "data": "2027-02-26",
+  "evento": {
+   "data": "2027-02-26",
+   "empresa": "LOJAS RENNER",
+   "evento": "Call 4Q26",
+   "extras": {
+    "fonte": "RI"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "LREN3",
+   "visto_em": "2026-12-03T20:47:06Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "81663220f3bf31cd3c83@retail-calendar"
+ },
+ "LREN3 resultado 1Q27": {
+  "assinatura": "f2418b267dbb2bc4",
+  "data": "2027-05-06",
+  "evento": {
+   "data": "2027-05-06",
+   "empresa": "LOJAS RENNER",
+   "evento": "Resultado 1Q27",
+   "extras": {
+    "entregue": "2026-12-03 15:05:47",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "LREN3",
+   "visto_em": "2026-12-03T20:47:06Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "b95c3b09f63be1654429@retail-calendar"
+ },
+ "LREN3 resultado 2Q27": {
+  "assinatura": "d7c1b8ec0e9c85d7",
+  "data": "2027-08-05",
+  "evento": {
+   "data": "2027-08-05",
+   "empresa": "LOJAS RENNER",
+   "evento": "Resultado 2Q27",
+   "extras": {
+    "entregue": "2026-12-03 15:05:47",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "LREN3",
+   "visto_em": "2026-12-03T20:47:06Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "c5bd5d913c29488ab296@retail-calendar"
+ },
+ "LREN3 resultado 3Q27": {
+  "assinatura": "b45a931851a4fc11",
+  "data": "2027-11-04",
+  "evento": {
+   "data": "2027-11-04",
+   "empresa": "LOJAS RENNER",
+   "evento": "Resultado 3Q27",
+   "extras": {
+    "entregue": "2026-12-03 15:05:47",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "LREN3",
+   "visto_em": "2026-12-03T20:47:06Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "97548964c83dd463536f@retail-calendar"
+ },
+ "LREN3 resultado 4Q26": {
+  "assinatura": "972a6440d735a70d",
+  "data": "2027-02-25",
+  "evento": {
+   "data": "2027-02-25",
+   "empresa": "LOJAS RENNER",
+   "evento": "Resultado 4Q26",
+   "extras": {
+    "entregue": "2026-12-03 15:05:47",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "LREN3",
+   "visto_em": "2026-12-03T20:47:06Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "ca337be0904dbd9dd42e@retail-calendar"
+ },
  "MELI resultado 1Q27": {
   "assinatura": "8d87c7b9a09d5d39",
   "data": "2027-05-06",
