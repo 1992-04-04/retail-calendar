@@ -1226,6 +1226,18 @@
     }
   },
   {
+    "ticker": "MELI",
+    "empresa": "MercadoLibre",
+    "evento": "Resultado 4Q26 (estimado)",
+    "data": "2027-02-24",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-07T15:47:44Z",
+    "extras": {
+      "fonte": "RI"
+    }
+  },
+  {
     "ticker": "LREN3",
     "empresa": "LOJAS RENNER",
     "evento": "Resultado 4Q26",
@@ -1237,16 +1249,6 @@
       "fonte": "CVM",
       "entregue": "2026-12-03 15:05:47"
     }
-  },
-  {
-    "ticker": "MELI",
-    "empresa": "MercadoLibre",
-    "evento": "Resultado 4Q26",
-    "data": "2027-02-25",
-    "hora": "18:00",
-    "periodo": "",
-    "visto_em": "2026-12-05T23:26:37Z",
-    "extras": {}
   },
   {
     "ticker": "LREN3",
