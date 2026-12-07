@@ -700,5 +700,194 @@
   ],
   "sequencia": 0,
   "uid": "e8c6d911f788a132aefb@retail-calendar"
+ },
+ "VULC3 call 1Q27 dia inteiro": {
+  "assinatura": "b751db5c71b82be8",
+  "data": "2027-05-05",
+  "evento": {
+   "data": "2027-05-05",
+   "empresa": "VULCABRAS",
+   "evento": "Call 1Q27",
+   "extras": {
+    "fonte": "RI"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "VULC3",
+   "visto_em": "2026-12-07T23:40:13Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "fc50f70e62be0497a48d@retail-calendar"
+ },
+ "VULC3 call 2Q27 dia inteiro": {
+  "assinatura": "0d606252d88fd764",
+  "data": "2027-08-04",
+  "evento": {
+   "data": "2027-08-04",
+   "empresa": "VULCABRAS",
+   "evento": "Call 2Q27",
+   "extras": {
+    "fonte": "RI"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "VULC3",
+   "visto_em": "2026-12-07T23:40:13Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "5256ffb18749edcf48b3@retail-calendar"
+ },
+ "VULC3 call 3Q27 dia inteiro": {
+  "assinatura": "453e50b8ab5ce51a",
+  "data": "2027-11-10",
+  "evento": {
+   "data": "2027-11-10",
+   "empresa": "VULCABRAS",
+   "evento": "Call 3Q27",
+   "extras": {
+    "fonte": "RI"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "VULC3",
+   "visto_em": "2026-12-07T23:40:13Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "7e3f133a920362866db0@retail-calendar"
+ },
+ "VULC3 call 4Q26 dia inteiro": {
+  "assinatura": "8223030efff42e87",
+  "data": "2027-03-03",
+  "evento": {
+   "data": "2027-03-03",
+   "empresa": "VULCABRAS",
+   "evento": "Call 4Q26",
+   "extras": {
+    "entregue": "2026-12-07 18:27:58",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "VULC3",
+   "visto_em": "2026-12-07T23:40:13Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "b76bb07fbbf5b407234f@retail-calendar"
+ },
+ "VULC3 resultado 1Q27": {
+  "assinatura": "ae7194d1945ffd90",
+  "data": "2027-05-04",
+  "evento": {
+   "data": "2027-05-04",
+   "empresa": "VULCABRAS",
+   "evento": "Resultado 1Q27",
+   "extras": {
+    "entregue": "2026-12-07 18:27:58",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "VULC3",
+   "visto_em": "2026-12-07T23:40:13Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "f6245d51e3b40244499e@retail-calendar"
+ },
+ "VULC3 resultado 2Q27": {
+  "assinatura": "b9c201532f4f1c2e",
+  "data": "2027-08-03",
+  "evento": {
+   "data": "2027-08-03",
+   "empresa": "VULCABRAS",
+   "evento": "Resultado 2Q27",
+   "extras": {
+    "entregue": "2026-12-07 18:27:58",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "VULC3",
+   "visto_em": "2026-12-07T23:40:13Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "ff3a1248cfed3448b7ed@retail-calendar"
+ },
+ "VULC3 resultado 3Q27": {
+  "assinatura": "3655fba6c5fa9c04",
+  "data": "2027-11-09",
+  "evento": {
+   "data": "2027-11-09",
+   "empresa": "VULCABRAS",
+   "evento": "Resultado 3Q27",
+   "extras": {
+    "entregue": "2026-12-07 18:27:58",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "VULC3",
+   "visto_em": "2026-12-07T23:40:13Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "c4769fd4bb36b0e96742@retail-calendar"
+ },
+ "VULC3 resultado 4Q26": {
+  "assinatura": "8aba45f5408e91ad",
+  "data": "2027-03-02",
+  "evento": {
+   "data": "2027-03-02",
+   "empresa": "VULCABRAS",
+   "evento": "Resultado 4Q26",
+   "extras": {
+    "entregue": "2026-12-07 18:27:58",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "VULC3",
+   "visto_em": "2026-12-07T23:40:13Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "bf3570615be623c53616@retail-calendar"
  }
 }

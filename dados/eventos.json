@@ -1273,6 +1273,32 @@
     "extras": {}
   },
   {
+    "ticker": "VULC3",
+    "empresa": "VULCABRAS",
+    "evento": "Resultado 4Q26",
+    "data": "2027-03-02",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-07T23:40:13Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-07 18:27:58"
+    }
+  },
+  {
+    "ticker": "VULC3",
+    "empresa": "VULCABRAS",
+    "evento": "Call 4Q26",
+    "data": "2027-03-03",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-07T23:40:13Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-07 18:27:58"
+    }
+  },
+  {
     "ticker": "RIAA3",
     "empresa": "RIACHUELO",
     "evento": "Resultado 4Q26",
@@ -1299,6 +1325,19 @@
     }
   },
   {
+    "ticker": "VULC3",
+    "empresa": "VULCABRAS",
+    "evento": "Resultado 1Q27",
+    "data": "2027-05-04",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-07T23:40:13Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-07 18:27:58"
+    }
+  },
+  {
     "ticker": "RIAA3",
     "empresa": "RIACHUELO",
     "evento": "Resultado 1Q27",
@@ -1309,6 +1348,18 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-03 18:19:41"
+    }
+  },
+  {
+    "ticker": "VULC3",
+    "empresa": "VULCABRAS",
+    "evento": "Call 1Q27",
+    "data": "2027-05-05",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-07T23:40:13Z",
+    "extras": {
+      "fonte": "RI"
     }
   },
   {
@@ -1387,6 +1438,19 @@
     }
   },
   {
+    "ticker": "VULC3",
+    "empresa": "VULCABRAS",
+    "evento": "Resultado 2Q27",
+    "data": "2027-08-03",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-07T23:40:13Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-07 18:27:58"
+    }
+  },
+  {
     "ticker": "RIAA3",
     "empresa": "RIACHUELO",
     "evento": "Resultado 2Q27",
@@ -1397,6 +1461,18 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-03 18:19:41"
+    }
+  },
+  {
+    "ticker": "VULC3",
+    "empresa": "VULCABRAS",
+    "evento": "Call 2Q27",
+    "data": "2027-08-04",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-07T23:40:13Z",
+    "extras": {
+      "fonte": "RI"
     }
   },
   {
@@ -1535,6 +1611,31 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-03 18:19:41"
+    }
+  },
+  {
+    "ticker": "VULC3",
+    "empresa": "VULCABRAS",
+    "evento": "Resultado 3Q27",
+    "data": "2027-11-09",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-07T23:40:13Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-07 18:27:58"
+    }
+  },
+  {
+    "ticker": "VULC3",
+    "empresa": "VULCABRAS",
+    "evento": "Call 3Q27",
+    "data": "2027-11-10",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-07T23:40:13Z",
+    "extras": {
+      "fonte": "RI"
     }
   },
   {
