@@ -1238,6 +1238,19 @@
     }
   },
   {
+    "ticker": "GMAT3",
+    "empresa": "GRUPO MATEUS",
+    "evento": "Resultado 4Q26",
+    "data": "2027-02-25",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-08T23:42:33Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-08 18:36:36"
+    }
+  },
+  {
     "ticker": "LREN3",
     "empresa": "LOJAS RENNER",
     "evento": "Resultado 4Q26",
@@ -1248,6 +1261,19 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-03 15:05:47"
+    }
+  },
+  {
+    "ticker": "GMAT3",
+    "empresa": "GRUPO MATEUS",
+    "evento": "Call 4Q26",
+    "data": "2027-02-26",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-08T23:42:33Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-08 18:36:36"
     }
   },
   {
@@ -1286,6 +1312,19 @@
     }
   },
   {
+    "ticker": "SMFT3",
+    "empresa": "SMART FIT",
+    "evento": "Resultado 4Q26",
+    "data": "2027-03-03",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-08T23:42:33Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-08 19:19:16"
+    }
+  },
+  {
     "ticker": "VULC3",
     "empresa": "VULCABRAS",
     "evento": "Call 4Q26",
@@ -1296,6 +1335,19 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-07 18:27:58"
+    }
+  },
+  {
+    "ticker": "SMFT3",
+    "empresa": "SMART FIT",
+    "evento": "Call 4Q26",
+    "data": "2027-03-04",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-08T23:42:33Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-08 19:19:16"
     }
   },
   {
@@ -1325,6 +1377,32 @@
     }
   },
   {
+    "ticker": "SBFG3",
+    "empresa": "GRUPO SBF",
+    "evento": "Resultado 4Q26",
+    "data": "2027-03-15",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-08T23:42:33Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-08 18:16:30"
+    }
+  },
+  {
+    "ticker": "SBFG3",
+    "empresa": "GRUPO SBF",
+    "evento": "Call 4Q26",
+    "data": "2027-03-16",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-08T23:42:33Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-08 18:16:30"
+    }
+  },
+  {
     "ticker": "VULC3",
     "empresa": "VULCABRAS",
     "evento": "Resultado 1Q27",
@@ -1348,6 +1426,19 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-03 18:19:41"
+    }
+  },
+  {
+    "ticker": "SMFT3",
+    "empresa": "SMART FIT",
+    "evento": "Resultado 1Q27",
+    "data": "2027-05-05",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-08T23:42:33Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-08 19:19:16"
     }
   },
   {
@@ -1414,6 +1505,19 @@
     }
   },
   {
+    "ticker": "SMFT3",
+    "empresa": "SMART FIT",
+    "evento": "Call 1Q27",
+    "data": "2027-05-06",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-08T23:42:33Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-08 19:19:16"
+    }
+  },
+  {
     "ticker": "ASAI3",
     "empresa": "ASSAI",
     "evento": "Call 1Q27",
@@ -1435,6 +1539,58 @@
     "visto_em": "2026-12-03T20:47:06Z",
     "extras": {
       "fonte": "RI"
+    }
+  },
+  {
+    "ticker": "SBFG3",
+    "empresa": "GRUPO SBF",
+    "evento": "Resultado 1Q27",
+    "data": "2027-05-10",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-08T23:42:33Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-08 18:16:30"
+    }
+  },
+  {
+    "ticker": "GMAT3",
+    "empresa": "GRUPO MATEUS",
+    "evento": "Resultado 1Q27",
+    "data": "2027-05-11",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-08T23:42:33Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-08 18:36:36"
+    }
+  },
+  {
+    "ticker": "SBFG3",
+    "empresa": "GRUPO SBF",
+    "evento": "Call 1Q27",
+    "data": "2027-05-11",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-08T23:42:33Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-08 18:16:30"
+    }
+  },
+  {
+    "ticker": "GMAT3",
+    "empresa": "GRUPO MATEUS",
+    "evento": "Call 1Q27",
+    "data": "2027-05-12",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-08T23:42:33Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-08 18:36:36"
     }
   },
   {
@@ -1461,6 +1617,19 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-03 18:19:41"
+    }
+  },
+  {
+    "ticker": "SMFT3",
+    "empresa": "SMART FIT",
+    "evento": "Resultado 2Q27",
+    "data": "2027-08-04",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-08T23:42:33Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-08 19:19:16"
     }
   },
   {
@@ -1527,6 +1696,19 @@
     }
   },
   {
+    "ticker": "SMFT3",
+    "empresa": "SMART FIT",
+    "evento": "Call 2Q27",
+    "data": "2027-08-05",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-08T23:42:33Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-08 19:19:16"
+    }
+  },
+  {
     "ticker": "ASAI3",
     "empresa": "ASSAI",
     "evento": "Call 2Q27",
@@ -1548,6 +1730,71 @@
     "visto_em": "2026-12-03T20:47:06Z",
     "extras": {
       "fonte": "RI"
+    }
+  },
+  {
+    "ticker": "GMAT3",
+    "empresa": "GRUPO MATEUS",
+    "evento": "Resultado 2Q27",
+    "data": "2027-08-10",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-08T23:42:33Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-08 18:36:36"
+    }
+  },
+  {
+    "ticker": "GMAT3",
+    "empresa": "GRUPO MATEUS",
+    "evento": "Call 2Q27",
+    "data": "2027-08-11",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-08T23:42:33Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-08 18:36:36"
+    }
+  },
+  {
+    "ticker": "SBFG3",
+    "empresa": "GRUPO SBF",
+    "evento": "Resultado 2Q27",
+    "data": "2027-08-16",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-08T23:42:33Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-08 18:16:30"
+    }
+  },
+  {
+    "ticker": "SBFG3",
+    "empresa": "GRUPO SBF",
+    "evento": "Call 2Q27",
+    "data": "2027-08-17",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-08T23:42:33Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-08 18:16:30"
+    }
+  },
+  {
+    "ticker": "SMFT3",
+    "empresa": "SMART FIT",
+    "evento": "Resultado 3Q27",
+    "data": "2027-11-03",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-08T23:42:33Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-08 19:19:16"
     }
   },
   {
@@ -1576,6 +1823,19 @@
     }
   },
   {
+    "ticker": "SMFT3",
+    "empresa": "SMART FIT",
+    "evento": "Call 3Q27",
+    "data": "2027-11-04",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-08T23:42:33Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-08 19:19:16"
+    }
+  },
+  {
     "ticker": "LREN3",
     "empresa": "LOJAS RENNER",
     "evento": "Call 3Q27",
@@ -1601,6 +1861,32 @@
     }
   },
   {
+    "ticker": "SBFG3",
+    "empresa": "GRUPO SBF",
+    "evento": "Resultado 3Q27",
+    "data": "2027-11-08",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-08T23:42:33Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-08 18:16:30"
+    }
+  },
+  {
+    "ticker": "GMAT3",
+    "empresa": "GRUPO MATEUS",
+    "evento": "Resultado 3Q27",
+    "data": "2027-11-09",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-08T23:42:33Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-08 18:36:36"
+    }
+  },
+  {
     "ticker": "RIAA3",
     "empresa": "RIACHUELO",
     "evento": "Call 3Q27",
@@ -1614,6 +1900,19 @@
     }
   },
   {
+    "ticker": "SBFG3",
+    "empresa": "GRUPO SBF",
+    "evento": "Call 3Q27",
+    "data": "2027-11-09",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-08T23:42:33Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-08 18:16:30"
+    }
+  },
+  {
     "ticker": "VULC3",
     "empresa": "VULCABRAS",
     "evento": "Resultado 3Q27",
@@ -1624,6 +1923,19 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-07 18:27:58"
+    }
+  },
+  {
+    "ticker": "GMAT3",
+    "empresa": "GRUPO MATEUS",
+    "evento": "Call 3Q27",
+    "data": "2027-11-10",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-08T23:42:33Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-08 18:36:36"
     }
   },
   {

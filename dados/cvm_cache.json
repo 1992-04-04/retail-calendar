@@ -514,5 +514,35 @@
   "call 2Q27": "2027-08-04",
   "call 3Q27": "2027-11-10",
   "call 4Q26": "2027-03-03"
+ },
+ "v4 https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1598180": {
+  "1Q27": "2027-05-10",
+  "2Q27": "2027-08-16",
+  "3Q27": "2027-11-08",
+  "4Q26": "2027-03-15",
+  "call 1Q27": "2027-05-11",
+  "call 2Q27": "2027-08-17",
+  "call 3Q27": "2027-11-09",
+  "call 4Q26": "2027-03-16"
+ },
+ "v4 https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1598209": {
+  "1Q27": "2027-05-11",
+  "2Q27": "2027-08-10",
+  "3Q27": "2027-11-09",
+  "4Q26": "2027-02-25",
+  "call 1Q27": "2027-05-12",
+  "call 2Q27": "2027-08-11",
+  "call 3Q27": "2027-11-10",
+  "call 4Q26": "2027-02-26"
+ },
+ "v4 https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1598327": {
+  "1Q27": "2027-05-05",
+  "2Q27": "2027-08-04",
+  "3Q27": "2027-11-03",
+  "4Q26": "2027-03-03",
+  "call 1Q27": "2027-05-06",
+  "call 2Q27": "2027-08-05",
+  "call 3Q27": "2027-11-04",
+  "call 4Q26": "2027-03-04"
  }
 }

@@ -208,6 +208,198 @@
   "sequencia": 0,
   "uid": "722f5faeaed8dd28d400@retail-calendar"
  },
+ "GMAT3 call 1Q27 dia inteiro": {
+  "assinatura": "82de1d3e3f7a70b7",
+  "data": "2027-05-12",
+  "evento": {
+   "data": "2027-05-12",
+   "empresa": "GRUPO MATEUS",
+   "evento": "Call 1Q27",
+   "extras": {
+    "entregue": "2026-12-08 18:36:36",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "GMAT3",
+   "visto_em": "2026-12-08T23:42:33Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "82b7928aca16bae766e9@retail-calendar"
+ },
+ "GMAT3 call 2Q27 dia inteiro": {
+  "assinatura": "93a820614640a91a",
+  "data": "2027-08-11",
+  "evento": {
+   "data": "2027-08-11",
+   "empresa": "GRUPO MATEUS",
+   "evento": "Call 2Q27",
+   "extras": {
+    "entregue": "2026-12-08 18:36:36",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "GMAT3",
+   "visto_em": "2026-12-08T23:42:33Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "c24bf96f6ba91de5d8be@retail-calendar"
+ },
+ "GMAT3 call 3Q27 dia inteiro": {
+  "assinatura": "82bd24bde9efdb73",
+  "data": "2027-11-10",
+  "evento": {
+   "data": "2027-11-10",
+   "empresa": "GRUPO MATEUS",
+   "evento": "Call 3Q27",
+   "extras": {
+    "entregue": "2026-12-08 18:36:36",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "GMAT3",
+   "visto_em": "2026-12-08T23:42:33Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "1b861f1566172f0194ff@retail-calendar"
+ },
+ "GMAT3 call 4Q26 dia inteiro": {
+  "assinatura": "4b543b6731f9c574",
+  "data": "2027-02-26",
+  "evento": {
+   "data": "2027-02-26",
+   "empresa": "GRUPO MATEUS",
+   "evento": "Call 4Q26",
+   "extras": {
+    "entregue": "2026-12-08 18:36:36",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "GMAT3",
+   "visto_em": "2026-12-08T23:42:33Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "51b5b9ed01ee305e0309@retail-calendar"
+ },
+ "GMAT3 resultado 1Q27": {
+  "assinatura": "4455d787ea1c3983",
+  "data": "2027-05-11",
+  "evento": {
+   "data": "2027-05-11",
+   "empresa": "GRUPO MATEUS",
+   "evento": "Resultado 1Q27",
+   "extras": {
+    "entregue": "2026-12-08 18:36:36",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "GMAT3",
+   "visto_em": "2026-12-08T23:42:33Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "d23ebb057ceee049cd8b@retail-calendar"
+ },
+ "GMAT3 resultado 2Q27": {
+  "assinatura": "228826b282a02570",
+  "data": "2027-08-10",
+  "evento": {
+   "data": "2027-08-10",
+   "empresa": "GRUPO MATEUS",
+   "evento": "Resultado 2Q27",
+   "extras": {
+    "entregue": "2026-12-08 18:36:36",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "GMAT3",
+   "visto_em": "2026-12-08T23:42:33Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "a6ede00e32b7493c5f95@retail-calendar"
+ },
+ "GMAT3 resultado 3Q27": {
+  "assinatura": "38c376da7587c34d",
+  "data": "2027-11-09",
+  "evento": {
+   "data": "2027-11-09",
+   "empresa": "GRUPO MATEUS",
+   "evento": "Resultado 3Q27",
+   "extras": {
+    "entregue": "2026-12-08 18:36:36",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "GMAT3",
+   "visto_em": "2026-12-08T23:42:33Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "7e89ec197474b2b3adbe@retail-calendar"
+ },
+ "GMAT3 resultado 4Q26": {
+  "assinatura": "b41c53061386c2bf",
+  "data": "2027-02-25",
+  "evento": {
+   "data": "2027-02-25",
+   "empresa": "GRUPO MATEUS",
+   "evento": "Resultado 4Q26",
+   "extras": {
+    "entregue": "2026-12-08 18:36:36",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "GMAT3",
+   "visto_em": "2026-12-08T23:42:33Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "7a4548b1bac6205b06e6@retail-calendar"
+ },
  "LREN3 call 1Q27 dia inteiro": {
   "assinatura": "01b4c8054b33dba6",
   "data": "2027-05-07",
@@ -680,6 +872,198 @@
   "sequencia": 0,
   "uid": "574a5953a72986bcac29@retail-calendar"
  },
+ "SBFG3 call 1Q27 dia inteiro": {
+  "assinatura": "d9705873e09ae053",
+  "data": "2027-05-11",
+  "evento": {
+   "data": "2027-05-11",
+   "empresa": "GRUPO SBF",
+   "evento": "Call 1Q27",
+   "extras": {
+    "entregue": "2026-12-08 18:16:30",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "SBFG3",
+   "visto_em": "2026-12-08T23:42:33Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "f48a692cd37de963af8c@retail-calendar"
+ },
+ "SBFG3 call 2Q27 dia inteiro": {
+  "assinatura": "647790522835876c",
+  "data": "2027-08-17",
+  "evento": {
+   "data": "2027-08-17",
+   "empresa": "GRUPO SBF",
+   "evento": "Call 2Q27",
+   "extras": {
+    "entregue": "2026-12-08 18:16:30",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "SBFG3",
+   "visto_em": "2026-12-08T23:42:33Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "ac4b5a864fd8dff428c2@retail-calendar"
+ },
+ "SBFG3 call 3Q27 dia inteiro": {
+  "assinatura": "19b9e77ac4abcdcd",
+  "data": "2027-11-09",
+  "evento": {
+   "data": "2027-11-09",
+   "empresa": "GRUPO SBF",
+   "evento": "Call 3Q27",
+   "extras": {
+    "entregue": "2026-12-08 18:16:30",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "SBFG3",
+   "visto_em": "2026-12-08T23:42:33Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "bd39cdf45e36d92a5e69@retail-calendar"
+ },
+ "SBFG3 call 4Q26 dia inteiro": {
+  "assinatura": "895c08011070c4e5",
+  "data": "2027-03-16",
+  "evento": {
+   "data": "2027-03-16",
+   "empresa": "GRUPO SBF",
+   "evento": "Call 4Q26",
+   "extras": {
+    "entregue": "2026-12-08 18:16:30",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "SBFG3",
+   "visto_em": "2026-12-08T23:42:33Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "2255792281e106242982@retail-calendar"
+ },
+ "SBFG3 resultado 1Q27": {
+  "assinatura": "90ea9f6194bef2c0",
+  "data": "2027-05-10",
+  "evento": {
+   "data": "2027-05-10",
+   "empresa": "GRUPO SBF",
+   "evento": "Resultado 1Q27",
+   "extras": {
+    "entregue": "2026-12-08 18:16:30",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "SBFG3",
+   "visto_em": "2026-12-08T23:42:33Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "a8d5b1a04cd0566f915d@retail-calendar"
+ },
+ "SBFG3 resultado 2Q27": {
+  "assinatura": "a80226c8ba45ffa7",
+  "data": "2027-08-16",
+  "evento": {
+   "data": "2027-08-16",
+   "empresa": "GRUPO SBF",
+   "evento": "Resultado 2Q27",
+   "extras": {
+    "entregue": "2026-12-08 18:16:30",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "SBFG3",
+   "visto_em": "2026-12-08T23:42:33Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "003dff5d65e4ba31b118@retail-calendar"
+ },
+ "SBFG3 resultado 3Q27": {
+  "assinatura": "34972e2c3c2cf25e",
+  "data": "2027-11-08",
+  "evento": {
+   "data": "2027-11-08",
+   "empresa": "GRUPO SBF",
+   "evento": "Resultado 3Q27",
+   "extras": {
+    "entregue": "2026-12-08 18:16:30",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "SBFG3",
+   "visto_em": "2026-12-08T23:42:33Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "7e52f8a259a5eaa11b39@retail-calendar"
+ },
+ "SBFG3 resultado 4Q26": {
+  "assinatura": "1e894f0d5c61501b",
+  "data": "2027-03-15",
+  "evento": {
+   "data": "2027-03-15",
+   "empresa": "GRUPO SBF",
+   "evento": "Resultado 4Q26",
+   "extras": {
+    "entregue": "2026-12-08 18:16:30",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "SBFG3",
+   "visto_em": "2026-12-08T23:42:33Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "d101fee297741d29ba72@retail-calendar"
+ },
  "SE resultado 4Q26": {
   "assinatura": "8df9c30592d8d4ce",
   "data": "2027-03-02",
@@ -700,6 +1084,198 @@
   ],
   "sequencia": 0,
   "uid": "e8c6d911f788a132aefb@retail-calendar"
+ },
+ "SMFT3 call 1Q27 dia inteiro": {
+  "assinatura": "bac865a8a8d85721",
+  "data": "2027-05-06",
+  "evento": {
+   "data": "2027-05-06",
+   "empresa": "SMART FIT",
+   "evento": "Call 1Q27",
+   "extras": {
+    "entregue": "2026-12-08 19:19:16",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "SMFT3",
+   "visto_em": "2026-12-08T23:42:33Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "1edf6075266b7fcbba6e@retail-calendar"
+ },
+ "SMFT3 call 2Q27 dia inteiro": {
+  "assinatura": "92c821fa23111033",
+  "data": "2027-08-05",
+  "evento": {
+   "data": "2027-08-05",
+   "empresa": "SMART FIT",
+   "evento": "Call 2Q27",
+   "extras": {
+    "entregue": "2026-12-08 19:19:16",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "SMFT3",
+   "visto_em": "2026-12-08T23:42:33Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "adce5e30a4a1feb2ecca@retail-calendar"
+ },
+ "SMFT3 call 3Q27 dia inteiro": {
+  "assinatura": "e68bc45c07dda525",
+  "data": "2027-11-04",
+  "evento": {
+   "data": "2027-11-04",
+   "empresa": "SMART FIT",
+   "evento": "Call 3Q27",
+   "extras": {
+    "entregue": "2026-12-08 19:19:16",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "SMFT3",
+   "visto_em": "2026-12-08T23:42:33Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "a11c913b829575da382d@retail-calendar"
+ },
+ "SMFT3 call 4Q26 dia inteiro": {
+  "assinatura": "db623aed7dd62c8e",
+  "data": "2027-03-04",
+  "evento": {
+   "data": "2027-03-04",
+   "empresa": "SMART FIT",
+   "evento": "Call 4Q26",
+   "extras": {
+    "entregue": "2026-12-08 19:19:16",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "SMFT3",
+   "visto_em": "2026-12-08T23:42:33Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "74d440337bb21e174217@retail-calendar"
+ },
+ "SMFT3 resultado 1Q27": {
+  "assinatura": "e7928c4eec780223",
+  "data": "2027-05-05",
+  "evento": {
+   "data": "2027-05-05",
+   "empresa": "SMART FIT",
+   "evento": "Resultado 1Q27",
+   "extras": {
+    "entregue": "2026-12-08 19:19:16",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "SMFT3",
+   "visto_em": "2026-12-08T23:42:33Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "c6030fed7df347957fbd@retail-calendar"
+ },
+ "SMFT3 resultado 2Q27": {
+  "assinatura": "8548116625f8cb16",
+  "data": "2027-08-04",
+  "evento": {
+   "data": "2027-08-04",
+   "empresa": "SMART FIT",
+   "evento": "Resultado 2Q27",
+   "extras": {
+    "entregue": "2026-12-08 19:19:16",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "SMFT3",
+   "visto_em": "2026-12-08T23:42:33Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "3ed2d31001662bb1e2e4@retail-calendar"
+ },
+ "SMFT3 resultado 3Q27": {
+  "assinatura": "967ab6192f1948b6",
+  "data": "2027-11-03",
+  "evento": {
+   "data": "2027-11-03",
+   "empresa": "SMART FIT",
+   "evento": "Resultado 3Q27",
+   "extras": {
+    "entregue": "2026-12-08 19:19:16",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "SMFT3",
+   "visto_em": "2026-12-08T23:42:33Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "eef11049e3499a8e1b5c@retail-calendar"
+ },
+ "SMFT3 resultado 4Q26": {
+  "assinatura": "877b7cadbc33f6d9",
+  "data": "2027-03-03",
+  "evento": {
+   "data": "2027-03-03",
+   "empresa": "SMART FIT",
+   "evento": "Resultado 4Q26",
+   "extras": {
+    "entregue": "2026-12-08 19:19:16",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "SMFT3",
+   "visto_em": "2026-12-08T23:42:33Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "25f0a6a3479bfd45c9c0@retail-calendar"
  },
  "VULC3 call 1Q27 dia inteiro": {
   "assinatura": "b751db5c71b82be8",
