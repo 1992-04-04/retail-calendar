@@ -1342,12 +1342,12 @@
     "empresa": "SMART FIT",
     "evento": "Call 4Q26",
     "data": "2027-03-04",
-    "hora": null,
+    "hora": "11:00",
     "periodo": "",
     "visto_em": "2026-12-08T23:42:33Z",
     "extras": {
-      "fonte": "CVM",
-      "entregue": "2026-12-08 19:19:16"
+      "fonte": "RI",
+      "fim": "12:00"
     }
   },
   {
@@ -1535,12 +1535,12 @@
     "empresa": "SMART FIT",
     "evento": "Call 1Q27",
     "data": "2027-05-06",
-    "hora": null,
+    "hora": "11:00",
     "periodo": "",
     "visto_em": "2026-12-08T23:42:33Z",
     "extras": {
-      "fonte": "CVM",
-      "entregue": "2026-12-08 19:19:16"
+      "fonte": "RI",
+      "fim": "12:00"
     }
   },
   {
@@ -1752,12 +1752,12 @@
     "empresa": "SMART FIT",
     "evento": "Call 2Q27",
     "data": "2027-08-05",
-    "hora": null,
+    "hora": "11:00",
     "periodo": "",
     "visto_em": "2026-12-08T23:42:33Z",
     "extras": {
-      "fonte": "CVM",
-      "entregue": "2026-12-08 19:19:16"
+      "fonte": "RI",
+      "fim": "12:00"
     }
   },
   {
@@ -1905,12 +1905,12 @@
     "empresa": "SMART FIT",
     "evento": "Call 3Q27",
     "data": "2027-11-04",
-    "hora": null,
+    "hora": "11:00",
     "periodo": "",
     "visto_em": "2026-12-08T23:42:33Z",
     "extras": {
-      "fonte": "CVM",
-      "entregue": "2026-12-08 19:19:16"
+      "fonte": "RI",
+      "fim": "12:00"
     }
   },
   {

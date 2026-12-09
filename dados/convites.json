@@ -1277,18 +1277,18 @@
   "sequencia": 0,
   "uid": "e8c6d911f788a132aefb@retail-calendar"
  },
- "SMFT3 call 1Q27 dia inteiro": {
-  "assinatura": "bac865a8a8d85721",
+ "SMFT3 call 1Q27": {
+  "assinatura": "06084e256103d196",
   "data": "2027-05-06",
   "evento": {
    "data": "2027-05-06",
    "empresa": "SMART FIT",
    "evento": "Call 1Q27",
    "extras": {
-    "entregue": "2026-12-08 19:19:16",
-    "fonte": "CVM"
+    "fim": "12:00",
+    "fonte": "RI"
    },
-   "hora": null,
+   "hora": "11:00",
    "periodo": "",
    "ticker": "SMFT3",
    "visto_em": "2026-12-08T23:42:33Z"
@@ -1299,20 +1299,20 @@
    "eb589560c66d"
   ],
   "sequencia": 0,
-  "uid": "1edf6075266b7fcbba6e@retail-calendar"
+  "uid": "8568990fd4d94796cc5b@retail-calendar"
  },
- "SMFT3 call 2Q27 dia inteiro": {
-  "assinatura": "92c821fa23111033",
+ "SMFT3 call 2Q27": {
+  "assinatura": "58c420d1442d1d61",
   "data": "2027-08-05",
   "evento": {
    "data": "2027-08-05",
    "empresa": "SMART FIT",
    "evento": "Call 2Q27",
    "extras": {
-    "entregue": "2026-12-08 19:19:16",
-    "fonte": "CVM"
+    "fim": "12:00",
+    "fonte": "RI"
    },
-   "hora": null,
+   "hora": "11:00",
    "periodo": "",
    "ticker": "SMFT3",
    "visto_em": "2026-12-08T23:42:33Z"
@@ -1323,20 +1323,20 @@
    "eb589560c66d"
   ],
   "sequencia": 0,
-  "uid": "adce5e30a4a1feb2ecca@retail-calendar"
+  "uid": "71af66bd661dde14d9d8@retail-calendar"
  },
- "SMFT3 call 3Q27 dia inteiro": {
-  "assinatura": "e68bc45c07dda525",
+ "SMFT3 call 3Q27": {
+  "assinatura": "49161cb982850a7a",
   "data": "2027-11-04",
   "evento": {
    "data": "2027-11-04",
    "empresa": "SMART FIT",
    "evento": "Call 3Q27",
    "extras": {
-    "entregue": "2026-12-08 19:19:16",
-    "fonte": "CVM"
+    "fim": "12:00",
+    "fonte": "RI"
    },
-   "hora": null,
+   "hora": "11:00",
    "periodo": "",
    "ticker": "SMFT3",
    "visto_em": "2026-12-08T23:42:33Z"
@@ -1347,20 +1347,20 @@
    "eb589560c66d"
   ],
   "sequencia": 0,
-  "uid": "a11c913b829575da382d@retail-calendar"
+  "uid": "c7833b2d3b2309560bc9@retail-calendar"
  },
- "SMFT3 call 4Q26 dia inteiro": {
-  "assinatura": "db623aed7dd62c8e",
+ "SMFT3 call 4Q26": {
+  "assinatura": "65a77acbb4e4733c",
   "data": "2027-03-04",
   "evento": {
    "data": "2027-03-04",
    "empresa": "SMART FIT",
    "evento": "Call 4Q26",
    "extras": {
-    "entregue": "2026-12-08 19:19:16",
-    "fonte": "CVM"
+    "fim": "12:00",
+    "fonte": "RI"
    },
-   "hora": null,
+   "hora": "11:00",
    "periodo": "",
    "ticker": "SMFT3",
    "visto_em": "2026-12-08T23:42:33Z"
@@ -1371,7 +1371,7 @@
    "eb589560c66d"
   ],
   "sequencia": 0,
-  "uid": "74d440337bb21e174217@retail-calendar"
+  "uid": "c9c7df6d859417c43b9d@retail-calendar"
  },
  "SMFT3 resultado 1Q27": {
   "assinatura": "e7928c4eec780223",
