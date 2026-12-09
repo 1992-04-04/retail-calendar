@@ -1377,6 +1377,19 @@
     }
   },
   {
+    "ticker": "NATU3",
+    "empresa": "NATURA",
+    "evento": "Resultado 4Q26",
+    "data": "2027-03-15",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-09T12:16:34Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-09 08:00:07"
+    }
+  },
+  {
     "ticker": "SBFG3",
     "empresa": "GRUPO SBF",
     "evento": "Resultado 4Q26",
@@ -1387,6 +1400,19 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-08 18:16:30"
+    }
+  },
+  {
+    "ticker": "NATU3",
+    "empresa": "NATURA",
+    "evento": "Call 4Q26",
+    "data": "2027-03-16",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-09T12:16:34Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-09 08:00:07"
     }
   },
   {
@@ -1542,6 +1568,19 @@
     }
   },
   {
+    "ticker": "NATU3",
+    "empresa": "NATURA",
+    "evento": "Resultado 1Q27",
+    "data": "2027-05-10",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-09T12:16:34Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-09 08:00:07"
+    }
+  },
+  {
     "ticker": "SBFG3",
     "empresa": "GRUPO SBF",
     "evento": "Resultado 1Q27",
@@ -1565,6 +1604,19 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-08 18:36:36"
+    }
+  },
+  {
+    "ticker": "NATU3",
+    "empresa": "NATURA",
+    "evento": "Call 1Q27",
+    "data": "2027-05-11",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-09T12:16:34Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-09 08:00:07"
     }
   },
   {
@@ -1733,6 +1785,19 @@
     }
   },
   {
+    "ticker": "NATU3",
+    "empresa": "NATURA",
+    "evento": "Resultado 2Q27",
+    "data": "2027-08-09",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-09T12:16:34Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-09 08:00:07"
+    }
+  },
+  {
     "ticker": "GMAT3",
     "empresa": "GRUPO MATEUS",
     "evento": "Resultado 2Q27",
@@ -1743,6 +1808,19 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-08 18:36:36"
+    }
+  },
+  {
+    "ticker": "NATU3",
+    "empresa": "NATURA",
+    "evento": "Call 2Q27",
+    "data": "2027-08-10",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-09T12:16:34Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-09 08:00:07"
     }
   },
   {
@@ -1964,6 +2042,19 @@
     }
   },
   {
+    "ticker": "NATU3",
+    "empresa": "NATURA",
+    "evento": "Resultado 3Q27",
+    "data": "2027-11-11",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-09T12:16:34Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-09 08:00:07"
+    }
+  },
+  {
     "ticker": "ASAI3",
     "empresa": "ASSAI",
     "evento": "Call 3Q27",
@@ -1973,6 +2064,19 @@
     "visto_em": "2026-12-02T20:47:07Z",
     "extras": {
       "fonte": "RI"
+    }
+  },
+  {
+    "ticker": "NATU3",
+    "empresa": "NATURA",
+    "evento": "Call 3Q27",
+    "data": "2027-11-12",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-09T12:16:34Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-09 08:00:07"
     }
   }
 ]
