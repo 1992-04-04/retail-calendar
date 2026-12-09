@@ -1338,6 +1338,19 @@
     }
   },
   {
+    "ticker": "LJQQ3",
+    "empresa": "QUERO-QUERO",
+    "evento": "Resultado 4Q26",
+    "data": "2027-03-04",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-09T23:43:40Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-09 18:12:46"
+    }
+  },
+  {
     "ticker": "SMFT3",
     "empresa": "SMART FIT",
     "evento": "Call 4Q26",
@@ -1348,6 +1361,19 @@
     "extras": {
       "fonte": "RI",
       "fim": "12:00"
+    }
+  },
+  {
+    "ticker": "LJQQ3",
+    "empresa": "QUERO-QUERO",
+    "evento": "Call 4Q26",
+    "data": "2027-03-05",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-09T23:43:40Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-09 18:12:46"
     }
   },
   {
@@ -1428,6 +1454,32 @@
     }
   },
   {
+    "ticker": "ALLD3",
+    "empresa": "ALLIED",
+    "evento": "Resultado 4Q26",
+    "data": "2027-03-18",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-09T23:43:40Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-09 18:32:25"
+    }
+  },
+  {
+    "ticker": "ALLD3",
+    "empresa": "ALLIED",
+    "evento": "Call 4Q26",
+    "data": "2027-03-19",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-09T23:43:40Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-09 18:32:25"
+    }
+  },
+  {
     "ticker": "VULC3",
     "empresa": "VULCABRAS",
     "evento": "Resultado 1Q27",
@@ -1438,6 +1490,19 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-07 18:27:58"
+    }
+  },
+  {
+    "ticker": "LJQQ3",
+    "empresa": "QUERO-QUERO",
+    "evento": "Resultado 1Q27",
+    "data": "2027-05-05",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-09T23:43:40Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-09 18:12:46"
     }
   },
   {
@@ -1489,6 +1554,19 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-02 16:15:45"
+    }
+  },
+  {
+    "ticker": "LJQQ3",
+    "empresa": "QUERO-QUERO",
+    "evento": "Call 1Q27",
+    "data": "2027-05-06",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-09T23:43:40Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-09 18:12:46"
     }
   },
   {
@@ -1644,6 +1722,32 @@
     }
   },
   {
+    "ticker": "ALLD3",
+    "empresa": "ALLIED",
+    "evento": "Resultado 1Q27",
+    "data": "2027-05-13",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-09T23:43:40Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-09 18:32:25"
+    }
+  },
+  {
+    "ticker": "ALLD3",
+    "empresa": "ALLIED",
+    "evento": "Call 1Q27",
+    "data": "2027-05-14",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-09T23:43:40Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-09 18:32:25"
+    }
+  },
+  {
     "ticker": "VULC3",
     "empresa": "VULCABRAS",
     "evento": "Resultado 2Q27",
@@ -1705,6 +1809,19 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-02 16:15:45"
+    }
+  },
+  {
+    "ticker": "LJQQ3",
+    "empresa": "QUERO-QUERO",
+    "evento": "Resultado 2Q27",
+    "data": "2027-08-05",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-09T23:43:40Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-09 18:12:46"
     }
   },
   {
@@ -1771,6 +1888,19 @@
     }
   },
   {
+    "ticker": "LJQQ3",
+    "empresa": "QUERO-QUERO",
+    "evento": "Call 2Q27",
+    "data": "2027-08-06",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-09T23:43:40Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-09 18:12:46"
+    }
+  },
+  {
     "ticker": "LREN3",
     "empresa": "LOJAS RENNER",
     "evento": "Call 2Q27",
@@ -1831,6 +1961,32 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-08 18:36:36"
+    }
+  },
+  {
+    "ticker": "ALLD3",
+    "empresa": "ALLIED",
+    "evento": "Resultado 2Q27",
+    "data": "2027-08-12",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-09T23:43:40Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-09 18:32:25"
+    }
+  },
+  {
+    "ticker": "ALLD3",
+    "empresa": "ALLIED",
+    "evento": "Call 2Q27",
+    "data": "2027-08-13",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-09T23:43:40Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-09 18:32:25"
     }
   },
   {
@@ -2014,6 +2170,19 @@
     }
   },
   {
+    "ticker": "LJQQ3",
+    "empresa": "QUERO-QUERO",
+    "evento": "Resultado 3Q27",
+    "data": "2027-11-10",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-09T23:43:40Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-09 18:12:46"
+    }
+  },
+  {
     "ticker": "VULC3",
     "empresa": "VULCABRAS",
     "evento": "Call 3Q27",
@@ -2023,6 +2192,19 @@
     "visto_em": "2026-12-07T23:40:13Z",
     "extras": {
       "fonte": "RI"
+    }
+  },
+  {
+    "ticker": "ALLD3",
+    "empresa": "ALLIED",
+    "evento": "Resultado 3Q27",
+    "data": "2027-11-11",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-09T23:43:40Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-09 18:32:25"
     }
   },
   {
@@ -2039,6 +2221,19 @@
     }
   },
   {
+    "ticker": "LJQQ3",
+    "empresa": "QUERO-QUERO",
+    "evento": "Call 3Q27",
+    "data": "2027-11-11",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-09T23:43:40Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-09 18:12:46"
+    }
+  },
+  {
     "ticker": "NATU3",
     "empresa": "NATURA",
     "evento": "Resultado 3Q27",
@@ -2049,6 +2244,19 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-09 08:00:07"
+    }
+  },
+  {
+    "ticker": "ALLD3",
+    "empresa": "ALLIED",
+    "evento": "Call 3Q27",
+    "data": "2027-11-12",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-09T23:43:40Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-09 18:32:25"
     }
   },
   {
