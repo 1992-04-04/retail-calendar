@@ -1314,6 +1314,19 @@
     }
   },
   {
+    "ticker": "CEAB3",
+    "empresa": "CEA MODAS",
+    "evento": "Resultado 4Q26",
+    "data": "2027-03-02",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 19:16:53"
+    }
+  },
+  {
     "ticker": "RADL3",
     "empresa": "RAIADROGASIL",
     "evento": "Resultado 4Q26",
@@ -1347,6 +1360,18 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-07 18:27:58"
+    }
+  },
+  {
+    "ticker": "CEAB3",
+    "empresa": "CEA MODAS",
+    "evento": "Call 4Q26",
+    "data": "2027-03-03",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "RI"
     }
   },
   {
@@ -1427,6 +1452,84 @@
     }
   },
   {
+    "ticker": "PGMN3",
+    "empresa": "PAGUE MENOS",
+    "evento": "Resultado 4Q26",
+    "data": "2027-03-08",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 18:35:06"
+    }
+  },
+  {
+    "ticker": "TFCO4",
+    "empresa": "TRACK FIELD",
+    "evento": "Resultado 4Q26",
+    "data": "2027-03-08",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 17:25:36"
+    }
+  },
+  {
+    "ticker": "MGLU3",
+    "empresa": "MAGAZ LUIZA",
+    "evento": "Resultado 4Q26",
+    "data": "2027-03-09",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 19:07:45"
+    }
+  },
+  {
+    "ticker": "PGMN3",
+    "empresa": "PAGUE MENOS",
+    "evento": "Call 4Q26",
+    "data": "2027-03-09",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 18:35:06"
+    }
+  },
+  {
+    "ticker": "TFCO4",
+    "empresa": "TRACK FIELD",
+    "evento": "Call 4Q26",
+    "data": "2027-03-09",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 17:25:36"
+    }
+  },
+  {
+    "ticker": "MGLU3",
+    "empresa": "MAGAZ LUIZA",
+    "evento": "Call 4Q26",
+    "data": "2027-03-10",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 19:07:45"
+    }
+  },
+  {
     "ticker": "RIAA3",
     "empresa": "RIACHUELO",
     "evento": "Resultado 4Q26",
@@ -1491,6 +1594,19 @@
     }
   },
   {
+    "ticker": "PFRM3",
+    "empresa": "PROFARMA",
+    "evento": "Resultado 4Q26",
+    "data": "2027-03-16",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 18:21:37"
+    }
+  },
+  {
     "ticker": "SBFG3",
     "empresa": "GRUPO SBF",
     "evento": "Call 4Q26",
@@ -1501,6 +1617,32 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-08 18:16:30"
+    }
+  },
+  {
+    "ticker": "AUAU3",
+    "empresa": "PETZCOBASI",
+    "evento": "Resultado 4Q26",
+    "data": "2027-03-17",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 17:28:01"
+    }
+  },
+  {
+    "ticker": "PFRM3",
+    "empresa": "PROFARMA",
+    "evento": "Call 4Q26",
+    "data": "2027-03-17",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 18:21:37"
     }
   },
   {
@@ -1517,6 +1659,18 @@
     }
   },
   {
+    "ticker": "AUAU3",
+    "empresa": "PETZCOBASI",
+    "evento": "Call 4Q26",
+    "data": "2027-03-18",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "RI"
+    }
+  },
+  {
     "ticker": "ALLD3",
     "empresa": "ALLIED",
     "evento": "Call 4Q26",
@@ -1527,6 +1681,32 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-09 18:32:25"
+    }
+  },
+  {
+    "ticker": "PGMN3",
+    "empresa": "PAGUE MENOS",
+    "evento": "Resultado 1Q27",
+    "data": "2027-05-03",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 18:35:06"
+    }
+  },
+  {
+    "ticker": "PGMN3",
+    "empresa": "PAGUE MENOS",
+    "evento": "Call 1Q27",
+    "data": "2027-05-04",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 18:35:06"
     }
   },
   {
@@ -1556,6 +1736,19 @@
     }
   },
   {
+    "ticker": "CEAB3",
+    "empresa": "CEA MODAS",
+    "evento": "Resultado 1Q27",
+    "data": "2027-05-05",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 19:16:53"
+    }
+  },
+  {
     "ticker": "LJQQ3",
     "empresa": "QUERO-QUERO",
     "evento": "Resultado 1Q27",
@@ -1566,6 +1759,19 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-09 18:12:46"
+    }
+  },
+  {
+    "ticker": "PFRM3",
+    "empresa": "PROFARMA",
+    "evento": "Resultado 1Q27",
+    "data": "2027-05-05",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 18:21:37"
     }
   },
   {
@@ -1646,6 +1852,18 @@
     }
   },
   {
+    "ticker": "CEAB3",
+    "empresa": "CEA MODAS",
+    "evento": "Call 1Q27",
+    "data": "2027-05-06",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "RI"
+    }
+  },
+  {
     "ticker": "LJQQ3",
     "empresa": "QUERO-QUERO",
     "evento": "Call 1Q27",
@@ -1680,6 +1898,19 @@
     "visto_em": "2026-10-26T17:01:06Z",
     "extras": {
       "fonte": "RI"
+    }
+  },
+  {
+    "ticker": "PFRM3",
+    "empresa": "PROFARMA",
+    "evento": "Call 1Q27",
+    "data": "2027-05-06",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 18:21:37"
     }
   },
   {
@@ -1771,6 +2002,19 @@
     }
   },
   {
+    "ticker": "TFCO4",
+    "empresa": "TRACK FIELD",
+    "evento": "Resultado 1Q27",
+    "data": "2027-05-10",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 17:25:36"
+    }
+  },
+  {
     "ticker": "GMAT3",
     "empresa": "GRUPO MATEUS",
     "evento": "Resultado 1Q27",
@@ -1809,6 +2053,32 @@
     }
   },
   {
+    "ticker": "TFCO4",
+    "empresa": "TRACK FIELD",
+    "evento": "Call 1Q27",
+    "data": "2027-05-11",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 17:25:36"
+    }
+  },
+  {
+    "ticker": "AUAU3",
+    "empresa": "PETZCOBASI",
+    "evento": "Resultado 1Q27",
+    "data": "2027-05-12",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 17:28:01"
+    }
+  },
+  {
     "ticker": "GMAT3",
     "empresa": "GRUPO MATEUS",
     "evento": "Call 1Q27",
@@ -1835,6 +2105,31 @@
     }
   },
   {
+    "ticker": "AUAU3",
+    "empresa": "PETZCOBASI",
+    "evento": "Call 1Q27",
+    "data": "2027-05-13",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "RI"
+    }
+  },
+  {
+    "ticker": "MGLU3",
+    "empresa": "MAGAZ LUIZA",
+    "evento": "Resultado 1Q27",
+    "data": "2027-05-13",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 19:07:45"
+    }
+  },
+  {
     "ticker": "ALLD3",
     "empresa": "ALLIED",
     "evento": "Call 1Q27",
@@ -1845,6 +2140,58 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-09 18:32:25"
+    }
+  },
+  {
+    "ticker": "MGLU3",
+    "empresa": "MAGAZ LUIZA",
+    "evento": "Call 1Q27",
+    "data": "2027-05-14",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 19:07:45"
+    }
+  },
+  {
+    "ticker": "PGMN3",
+    "empresa": "PAGUE MENOS",
+    "evento": "Resultado 2Q27",
+    "data": "2027-08-02",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 18:35:06"
+    }
+  },
+  {
+    "ticker": "PFRM3",
+    "empresa": "PROFARMA",
+    "evento": "Resultado 2Q27",
+    "data": "2027-08-03",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 18:21:37"
+    }
+  },
+  {
+    "ticker": "PGMN3",
+    "empresa": "PAGUE MENOS",
+    "evento": "Call 2Q27",
+    "data": "2027-08-03",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 18:35:06"
     }
   },
   {
@@ -1871,6 +2218,32 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-07 18:27:58"
+    }
+  },
+  {
+    "ticker": "CEAB3",
+    "empresa": "CEA MODAS",
+    "evento": "Resultado 2Q27",
+    "data": "2027-08-04",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 19:16:53"
+    }
+  },
+  {
+    "ticker": "PFRM3",
+    "empresa": "PROFARMA",
+    "evento": "Call 2Q27",
+    "data": "2027-08-04",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 18:21:37"
     }
   },
   {
@@ -1935,6 +2308,18 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-02 16:15:45"
+    }
+  },
+  {
+    "ticker": "CEAB3",
+    "empresa": "CEA MODAS",
+    "evento": "Call 2Q27",
+    "data": "2027-08-05",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "RI"
     }
   },
   {
@@ -1976,6 +2361,19 @@
     }
   },
   {
+    "ticker": "MGLU3",
+    "empresa": "MAGAZ LUIZA",
+    "evento": "Resultado 2Q27",
+    "data": "2027-08-05",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 19:07:45"
+    }
+  },
+  {
     "ticker": "RIAA3",
     "empresa": "RIACHUELO",
     "evento": "Call 2Q27",
@@ -2038,6 +2436,19 @@
     }
   },
   {
+    "ticker": "MGLU3",
+    "empresa": "MAGAZ LUIZA",
+    "evento": "Call 2Q27",
+    "data": "2027-08-06",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 19:07:45"
+    }
+  },
+  {
     "ticker": "NATU3",
     "empresa": "NATURA",
     "evento": "Resultado 2Q27",
@@ -2076,6 +2487,19 @@
     }
   },
   {
+    "ticker": "AUAU3",
+    "empresa": "PETZCOBASI",
+    "evento": "Resultado 2Q27",
+    "data": "2027-08-11",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 17:28:01"
+    }
+  },
+  {
     "ticker": "AZZA3",
     "empresa": "AZZAS 2154",
     "evento": "Resultado 2Q27",
@@ -2102,6 +2526,19 @@
     }
   },
   {
+    "ticker": "TFCO4",
+    "empresa": "TRACK FIELD",
+    "evento": "Resultado 2Q27",
+    "data": "2027-08-11",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 17:25:36"
+    }
+  },
+  {
     "ticker": "ALLD3",
     "empresa": "ALLIED",
     "evento": "Resultado 2Q27",
@@ -2115,6 +2552,18 @@
     }
   },
   {
+    "ticker": "AUAU3",
+    "empresa": "PETZCOBASI",
+    "evento": "Call 2Q27",
+    "data": "2027-08-12",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "RI"
+    }
+  },
+  {
     "ticker": "AZZA3",
     "empresa": "AZZAS 2154",
     "evento": "Call 2Q27",
@@ -2124,6 +2573,19 @@
     "visto_em": "2026-12-10T16:19:57Z",
     "extras": {
       "fonte": "RI"
+    }
+  },
+  {
+    "ticker": "TFCO4",
+    "empresa": "TRACK FIELD",
+    "evento": "Call 2Q27",
+    "data": "2027-08-12",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 17:25:36"
     }
   },
   {
@@ -2166,6 +2628,19 @@
     }
   },
   {
+    "ticker": "PGMN3",
+    "empresa": "PAGUE MENOS",
+    "evento": "Resultado 3Q27",
+    "data": "2027-11-03",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 18:35:06"
+    }
+  },
+  {
     "ticker": "SMFT3",
     "empresa": "SMART FIT",
     "evento": "Resultado 3Q27",
@@ -2204,6 +2679,32 @@
     }
   },
   {
+    "ticker": "MGLU3",
+    "empresa": "MAGAZ LUIZA",
+    "evento": "Resultado 3Q27",
+    "data": "2027-11-04",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 19:07:45"
+    }
+  },
+  {
+    "ticker": "PGMN3",
+    "empresa": "PAGUE MENOS",
+    "evento": "Call 3Q27",
+    "data": "2027-11-04",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 18:35:06"
+    }
+  },
+  {
     "ticker": "SMFT3",
     "empresa": "SMART FIT",
     "evento": "Call 3Q27",
@@ -2226,6 +2727,19 @@
     "visto_em": "2026-12-03T20:47:06Z",
     "extras": {
       "fonte": "RI"
+    }
+  },
+  {
+    "ticker": "MGLU3",
+    "empresa": "MAGAZ LUIZA",
+    "evento": "Call 3Q27",
+    "data": "2027-11-05",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 19:07:45"
     }
   },
   {
@@ -2255,6 +2769,19 @@
     }
   },
   {
+    "ticker": "CEAB3",
+    "empresa": "CEA MODAS",
+    "evento": "Resultado 3Q27",
+    "data": "2027-11-09",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 19:16:53"
+    }
+  },
+  {
     "ticker": "GMAT3",
     "empresa": "GRUPO MATEUS",
     "evento": "Resultado 3Q27",
@@ -2265,6 +2792,19 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-08 18:36:36"
+    }
+  },
+  {
+    "ticker": "PFRM3",
+    "empresa": "PROFARMA",
+    "evento": "Resultado 3Q27",
+    "data": "2027-11-09",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 18:21:37"
     }
   },
   {
@@ -2320,6 +2860,19 @@
     }
   },
   {
+    "ticker": "AUAU3",
+    "empresa": "PETZCOBASI",
+    "evento": "Resultado 3Q27",
+    "data": "2027-11-10",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 17:28:01"
+    }
+  },
+  {
     "ticker": "AZZA3",
     "empresa": "AZZAS 2154",
     "evento": "Resultado 3Q27",
@@ -2330,6 +2883,18 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-10 09:47:35"
+    }
+  },
+  {
+    "ticker": "CEAB3",
+    "empresa": "CEA MODAS",
+    "evento": "Call 3Q27",
+    "data": "2027-11-10",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "RI"
     }
   },
   {
@@ -2356,6 +2921,19 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-09 18:12:46"
+    }
+  },
+  {
+    "ticker": "PFRM3",
+    "empresa": "PROFARMA",
+    "evento": "Call 3Q27",
+    "data": "2027-11-10",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 18:21:37"
     }
   },
   {
@@ -2410,6 +2988,18 @@
     }
   },
   {
+    "ticker": "AUAU3",
+    "empresa": "PETZCOBASI",
+    "evento": "Call 3Q27",
+    "data": "2027-11-11",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "RI"
+    }
+  },
+  {
     "ticker": "AZZA3",
     "empresa": "AZZAS 2154",
     "evento": "Call 3Q27",
@@ -2447,6 +3037,19 @@
     }
   },
   {
+    "ticker": "TFCO4",
+    "empresa": "TRACK FIELD",
+    "evento": "Resultado 3Q27",
+    "data": "2027-11-11",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 17:25:36"
+    }
+  },
+  {
     "ticker": "ALLD3",
     "empresa": "ALLIED",
     "evento": "Call 3Q27",
@@ -2481,6 +3084,19 @@
     "visto_em": "2026-12-09T12:16:34Z",
     "extras": {
       "fonte": "RI"
+    }
+  },
+  {
+    "ticker": "TFCO4",
+    "empresa": "TRACK FIELD",
+    "evento": "Call 3Q27",
+    "data": "2027-11-12",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T23:53:26Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 17:25:36"
     }
   }
 ]

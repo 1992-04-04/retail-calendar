@@ -379,6 +379,194 @@
   "sequencia": 0,
   "uid": "eaea24570f0bb6b8c1d3@retail-calendar"
  },
+ "AUAU3 call 1Q27 dia inteiro": {
+  "assinatura": "75db48ded7608acb",
+  "data": "2027-05-13",
+  "evento": {
+   "data": "2027-05-13",
+   "empresa": "PETZCOBASI",
+   "evento": "Call 1Q27",
+   "extras": {
+    "fonte": "RI"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "AUAU3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "fa1656840bc24d043273@retail-calendar"
+ },
+ "AUAU3 call 2Q27 dia inteiro": {
+  "assinatura": "ec3bdcca79d0b476",
+  "data": "2027-08-12",
+  "evento": {
+   "data": "2027-08-12",
+   "empresa": "PETZCOBASI",
+   "evento": "Call 2Q27",
+   "extras": {
+    "fonte": "RI"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "AUAU3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "608fc11c4b3a343ddc6e@retail-calendar"
+ },
+ "AUAU3 call 3Q27 dia inteiro": {
+  "assinatura": "44d0367d1b5d1f06",
+  "data": "2027-11-11",
+  "evento": {
+   "data": "2027-11-11",
+   "empresa": "PETZCOBASI",
+   "evento": "Call 3Q27",
+   "extras": {
+    "fonte": "RI"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "AUAU3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "906219556323ae5c789e@retail-calendar"
+ },
+ "AUAU3 call 4Q26 dia inteiro": {
+  "assinatura": "220bec8f5114f796",
+  "data": "2027-03-18",
+  "evento": {
+   "data": "2027-03-18",
+   "empresa": "PETZCOBASI",
+   "evento": "Call 4Q26",
+   "extras": {
+    "fonte": "RI"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "AUAU3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "383de90f1f2fe2663104@retail-calendar"
+ },
+ "AUAU3 resultado 1Q27": {
+  "assinatura": "8324dcbbe373e353",
+  "data": "2027-05-12",
+  "evento": {
+   "data": "2027-05-12",
+   "empresa": "PETZCOBASI",
+   "evento": "Resultado 1Q27",
+   "extras": {
+    "entregue": "2026-12-10 17:28:01",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "AUAU3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "1cf3281269d0dbf67a2a@retail-calendar"
+ },
+ "AUAU3 resultado 2Q27": {
+  "assinatura": "b9b25d1a052aba57",
+  "data": "2027-08-11",
+  "evento": {
+   "data": "2027-08-11",
+   "empresa": "PETZCOBASI",
+   "evento": "Resultado 2Q27",
+   "extras": {
+    "entregue": "2026-12-10 17:28:01",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "AUAU3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "6b26dc968ad39c2003b3@retail-calendar"
+ },
+ "AUAU3 resultado 3Q27": {
+  "assinatura": "dbfc856445bb42e8",
+  "data": "2027-11-10",
+  "evento": {
+   "data": "2027-11-10",
+   "empresa": "PETZCOBASI",
+   "evento": "Resultado 3Q27",
+   "extras": {
+    "entregue": "2026-12-10 17:28:01",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "AUAU3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "5d5ed4c2ecb2175faa5f@retail-calendar"
+ },
+ "AUAU3 resultado 4Q26": {
+  "assinatura": "e856aaa983b4dd11",
+  "data": "2027-03-17",
+  "evento": {
+   "data": "2027-03-17",
+   "empresa": "PETZCOBASI",
+   "evento": "Resultado 4Q26",
+   "extras": {
+    "entregue": "2026-12-10 17:28:01",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "AUAU3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "9faf916234b21020fd37@retail-calendar"
+ },
  "AZZA3 call 1Q27 dia inteiro": {
   "assinatura": "65dbf2945fb4cc5e",
   "data": "2027-05-07",
@@ -591,6 +779,194 @@
   ],
   "sequencia": 0,
   "uid": "722f5faeaed8dd28d400@retail-calendar"
+ },
+ "CEAB3 call 1Q27 dia inteiro": {
+  "assinatura": "1aeecd93fc2294b5",
+  "data": "2027-05-06",
+  "evento": {
+   "data": "2027-05-06",
+   "empresa": "CEA MODAS",
+   "evento": "Call 1Q27",
+   "extras": {
+    "fonte": "RI"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "CEAB3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "4879beb1b42f1f873625@retail-calendar"
+ },
+ "CEAB3 call 2Q27 dia inteiro": {
+  "assinatura": "d688d8dc8c269a59",
+  "data": "2027-08-05",
+  "evento": {
+   "data": "2027-08-05",
+   "empresa": "CEA MODAS",
+   "evento": "Call 2Q27",
+   "extras": {
+    "fonte": "RI"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "CEAB3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "7c4885b95aa22a8cb42a@retail-calendar"
+ },
+ "CEAB3 call 3Q27 dia inteiro": {
+  "assinatura": "24cc472bc0e61d60",
+  "data": "2027-11-10",
+  "evento": {
+   "data": "2027-11-10",
+   "empresa": "CEA MODAS",
+   "evento": "Call 3Q27",
+   "extras": {
+    "fonte": "RI"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "CEAB3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "289be70255ff6ef95a13@retail-calendar"
+ },
+ "CEAB3 call 4Q26 dia inteiro": {
+  "assinatura": "3cca2a51cad2bcc0",
+  "data": "2027-03-03",
+  "evento": {
+   "data": "2027-03-03",
+   "empresa": "CEA MODAS",
+   "evento": "Call 4Q26",
+   "extras": {
+    "fonte": "RI"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "CEAB3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "cdd7e40190e2a57e3d00@retail-calendar"
+ },
+ "CEAB3 resultado 1Q27": {
+  "assinatura": "04948c4d11179ac0",
+  "data": "2027-05-05",
+  "evento": {
+   "data": "2027-05-05",
+   "empresa": "CEA MODAS",
+   "evento": "Resultado 1Q27",
+   "extras": {
+    "entregue": "2026-12-10 19:16:53",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "CEAB3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "d8087d302edf47f4415a@retail-calendar"
+ },
+ "CEAB3 resultado 2Q27": {
+  "assinatura": "3269798496ab059d",
+  "data": "2027-08-04",
+  "evento": {
+   "data": "2027-08-04",
+   "empresa": "CEA MODAS",
+   "evento": "Resultado 2Q27",
+   "extras": {
+    "entregue": "2026-12-10 19:16:53",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "CEAB3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "82a4a63c7cb6893ae779@retail-calendar"
+ },
+ "CEAB3 resultado 3Q27": {
+  "assinatura": "811750d7418d469b",
+  "data": "2027-11-09",
+  "evento": {
+   "data": "2027-11-09",
+   "empresa": "CEA MODAS",
+   "evento": "Resultado 3Q27",
+   "extras": {
+    "entregue": "2026-12-10 19:16:53",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "CEAB3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "392ce7dc4a99c2b50bfd@retail-calendar"
+ },
+ "CEAB3 resultado 4Q26": {
+  "assinatura": "33bf40574e2a96ef",
+  "data": "2027-03-02",
+  "evento": {
+   "data": "2027-03-02",
+   "empresa": "CEA MODAS",
+   "evento": "Resultado 4Q26",
+   "extras": {
+    "entregue": "2026-12-10 19:16:53",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "CEAB3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "a3c59ead0c2ea130601e@retail-calendar"
  },
  "GMAT3 call 1Q27 dia inteiro": {
   "assinatura": "82de1d3e3f7a70b7",
@@ -1256,6 +1632,198 @@
   "sequencia": 4,
   "uid": "d2bbf0586c9036003d64@retail-calendar"
  },
+ "MGLU3 call 1Q27 dia inteiro": {
+  "assinatura": "9de212b1170bc1c3",
+  "data": "2027-05-14",
+  "evento": {
+   "data": "2027-05-14",
+   "empresa": "MAGAZ LUIZA",
+   "evento": "Call 1Q27",
+   "extras": {
+    "entregue": "2026-12-10 19:07:45",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "MGLU3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "6f8db14bc811bf8febd9@retail-calendar"
+ },
+ "MGLU3 call 2Q27 dia inteiro": {
+  "assinatura": "cce2b60a8b1569b7",
+  "data": "2027-08-06",
+  "evento": {
+   "data": "2027-08-06",
+   "empresa": "MAGAZ LUIZA",
+   "evento": "Call 2Q27",
+   "extras": {
+    "entregue": "2026-12-10 19:07:45",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "MGLU3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "0a45856218de07df9bc2@retail-calendar"
+ },
+ "MGLU3 call 3Q27 dia inteiro": {
+  "assinatura": "cfb3cf7c7336870a",
+  "data": "2027-11-05",
+  "evento": {
+   "data": "2027-11-05",
+   "empresa": "MAGAZ LUIZA",
+   "evento": "Call 3Q27",
+   "extras": {
+    "entregue": "2026-12-10 19:07:45",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "MGLU3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "d20b0e8c1dc11a9dcb54@retail-calendar"
+ },
+ "MGLU3 call 4Q26 dia inteiro": {
+  "assinatura": "2c9e8cdeb1dd4b1c",
+  "data": "2027-03-10",
+  "evento": {
+   "data": "2027-03-10",
+   "empresa": "MAGAZ LUIZA",
+   "evento": "Call 4Q26",
+   "extras": {
+    "entregue": "2026-12-10 19:07:45",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "MGLU3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "47fdd7cdda589922e572@retail-calendar"
+ },
+ "MGLU3 resultado 1Q27": {
+  "assinatura": "e4899d686719d260",
+  "data": "2027-05-13",
+  "evento": {
+   "data": "2027-05-13",
+   "empresa": "MAGAZ LUIZA",
+   "evento": "Resultado 1Q27",
+   "extras": {
+    "entregue": "2026-12-10 19:07:45",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "MGLU3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "89911b756d40b48b498d@retail-calendar"
+ },
+ "MGLU3 resultado 2Q27": {
+  "assinatura": "f129585edbdd126e",
+  "data": "2027-08-05",
+  "evento": {
+   "data": "2027-08-05",
+   "empresa": "MAGAZ LUIZA",
+   "evento": "Resultado 2Q27",
+   "extras": {
+    "entregue": "2026-12-10 19:07:45",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "MGLU3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "2b8557a6079c13c642e8@retail-calendar"
+ },
+ "MGLU3 resultado 3Q27": {
+  "assinatura": "644a9923e68c1b31",
+  "data": "2027-11-04",
+  "evento": {
+   "data": "2027-11-04",
+   "empresa": "MAGAZ LUIZA",
+   "evento": "Resultado 3Q27",
+   "extras": {
+    "entregue": "2026-12-10 19:07:45",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "MGLU3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "e985d942fe1b77956357@retail-calendar"
+ },
+ "MGLU3 resultado 4Q26": {
+  "assinatura": "6fdfff4ef8b50902",
+  "data": "2027-03-09",
+  "evento": {
+   "data": "2027-03-09",
+   "empresa": "MAGAZ LUIZA",
+   "evento": "Resultado 4Q26",
+   "extras": {
+    "entregue": "2026-12-10 19:07:45",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "MGLU3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "1f081d34a734a1f1d2a3@retail-calendar"
+ },
  "NATU3 call 1Q27 dia inteiro": {
   "assinatura": "db3fac92b1031d62",
   "data": "2027-05-11",
@@ -1447,6 +2015,390 @@
   ],
   "sequencia": 0,
   "uid": "beae9e43da5fe56741e3@retail-calendar"
+ },
+ "PFRM3 call 1Q27 dia inteiro": {
+  "assinatura": "879571cb3d55b7ac",
+  "data": "2027-05-06",
+  "evento": {
+   "data": "2027-05-06",
+   "empresa": "PROFARMA",
+   "evento": "Call 1Q27",
+   "extras": {
+    "entregue": "2026-12-10 18:21:37",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "PFRM3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "028b9ad15eae5c0b52bb@retail-calendar"
+ },
+ "PFRM3 call 2Q27 dia inteiro": {
+  "assinatura": "53fdb68cce420588",
+  "data": "2027-08-04",
+  "evento": {
+   "data": "2027-08-04",
+   "empresa": "PROFARMA",
+   "evento": "Call 2Q27",
+   "extras": {
+    "entregue": "2026-12-10 18:21:37",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "PFRM3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "ba28e62448bf28cde91c@retail-calendar"
+ },
+ "PFRM3 call 3Q27 dia inteiro": {
+  "assinatura": "b6468f1c485e183f",
+  "data": "2027-11-10",
+  "evento": {
+   "data": "2027-11-10",
+   "empresa": "PROFARMA",
+   "evento": "Call 3Q27",
+   "extras": {
+    "entregue": "2026-12-10 18:21:37",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "PFRM3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "8c9557d375d05ccadf14@retail-calendar"
+ },
+ "PFRM3 call 4Q26 dia inteiro": {
+  "assinatura": "571a7721fc79b9e8",
+  "data": "2027-03-17",
+  "evento": {
+   "data": "2027-03-17",
+   "empresa": "PROFARMA",
+   "evento": "Call 4Q26",
+   "extras": {
+    "entregue": "2026-12-10 18:21:37",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "PFRM3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "4ceb4d8665427ce82ca2@retail-calendar"
+ },
+ "PFRM3 resultado 1Q27": {
+  "assinatura": "0a947bc4b0d67cfd",
+  "data": "2027-05-05",
+  "evento": {
+   "data": "2027-05-05",
+   "empresa": "PROFARMA",
+   "evento": "Resultado 1Q27",
+   "extras": {
+    "entregue": "2026-12-10 18:21:37",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "PFRM3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "09dafc75a4cd1282560e@retail-calendar"
+ },
+ "PFRM3 resultado 2Q27": {
+  "assinatura": "70351aaf71976c50",
+  "data": "2027-08-03",
+  "evento": {
+   "data": "2027-08-03",
+   "empresa": "PROFARMA",
+   "evento": "Resultado 2Q27",
+   "extras": {
+    "entregue": "2026-12-10 18:21:37",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "PFRM3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "a89f113daafdbe52df29@retail-calendar"
+ },
+ "PFRM3 resultado 3Q27": {
+  "assinatura": "8c9bfca776b48c22",
+  "data": "2027-11-09",
+  "evento": {
+   "data": "2027-11-09",
+   "empresa": "PROFARMA",
+   "evento": "Resultado 3Q27",
+   "extras": {
+    "entregue": "2026-12-10 18:21:37",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "PFRM3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "a1db4cd6c46dd50059fa@retail-calendar"
+ },
+ "PFRM3 resultado 4Q26": {
+  "assinatura": "70d4791bc7494b00",
+  "data": "2027-03-16",
+  "evento": {
+   "data": "2027-03-16",
+   "empresa": "PROFARMA",
+   "evento": "Resultado 4Q26",
+   "extras": {
+    "entregue": "2026-12-10 18:21:37",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "PFRM3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "a45427878d0ee4b52b08@retail-calendar"
+ },
+ "PGMN3 call 1Q27 dia inteiro": {
+  "assinatura": "282f743e1e1b6952",
+  "data": "2027-05-04",
+  "evento": {
+   "data": "2027-05-04",
+   "empresa": "PAGUE MENOS",
+   "evento": "Call 1Q27",
+   "extras": {
+    "entregue": "2026-12-10 18:35:06",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "PGMN3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "6fe7c0bc62c4c72f1c0a@retail-calendar"
+ },
+ "PGMN3 call 2Q27 dia inteiro": {
+  "assinatura": "e48de1c78db80b6b",
+  "data": "2027-08-03",
+  "evento": {
+   "data": "2027-08-03",
+   "empresa": "PAGUE MENOS",
+   "evento": "Call 2Q27",
+   "extras": {
+    "entregue": "2026-12-10 18:35:06",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "PGMN3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "ee056aa0e2b72203a2df@retail-calendar"
+ },
+ "PGMN3 call 3Q27 dia inteiro": {
+  "assinatura": "ff7888883c5ae4b9",
+  "data": "2027-11-04",
+  "evento": {
+   "data": "2027-11-04",
+   "empresa": "PAGUE MENOS",
+   "evento": "Call 3Q27",
+   "extras": {
+    "entregue": "2026-12-10 18:35:06",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "PGMN3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "a8d6ad55eb8cc5a58ddc@retail-calendar"
+ },
+ "PGMN3 call 4Q26 dia inteiro": {
+  "assinatura": "50b9c4b79a1c24d5",
+  "data": "2027-03-09",
+  "evento": {
+   "data": "2027-03-09",
+   "empresa": "PAGUE MENOS",
+   "evento": "Call 4Q26",
+   "extras": {
+    "entregue": "2026-12-10 18:35:06",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "PGMN3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "7c931f924a51ce4a00d0@retail-calendar"
+ },
+ "PGMN3 resultado 1Q27": {
+  "assinatura": "0fbb741d81236308",
+  "data": "2027-05-03",
+  "evento": {
+   "data": "2027-05-03",
+   "empresa": "PAGUE MENOS",
+   "evento": "Resultado 1Q27",
+   "extras": {
+    "entregue": "2026-12-10 18:35:06",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "PGMN3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "4b6d4b4d3ca8d4c357c7@retail-calendar"
+ },
+ "PGMN3 resultado 2Q27": {
+  "assinatura": "0ce175edf580b85f",
+  "data": "2027-08-02",
+  "evento": {
+   "data": "2027-08-02",
+   "empresa": "PAGUE MENOS",
+   "evento": "Resultado 2Q27",
+   "extras": {
+    "entregue": "2026-12-10 18:35:06",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "PGMN3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "3abbeb61e51218ed3ade@retail-calendar"
+ },
+ "PGMN3 resultado 3Q27": {
+  "assinatura": "78f3ba6620e519de",
+  "data": "2027-11-03",
+  "evento": {
+   "data": "2027-11-03",
+   "empresa": "PAGUE MENOS",
+   "evento": "Resultado 3Q27",
+   "extras": {
+    "entregue": "2026-12-10 18:35:06",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "PGMN3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "f01694ec03981ac0e37c@retail-calendar"
+ },
+ "PGMN3 resultado 4Q26": {
+  "assinatura": "5b8bfa873896dc98",
+  "data": "2027-03-08",
+  "evento": {
+   "data": "2027-03-08",
+   "empresa": "PAGUE MENOS",
+   "evento": "Resultado 4Q26",
+   "extras": {
+    "entregue": "2026-12-10 18:35:06",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "PGMN3",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "483386bf3be15c38fc04@retail-calendar"
  },
  "RADL3 call 1Q27 dia inteiro": {
   "assinatura": "07113436c8e202f8",
@@ -2236,6 +3188,198 @@
   ],
   "sequencia": 0,
   "uid": "25f0a6a3479bfd45c9c0@retail-calendar"
+ },
+ "TFCO4 call 1Q27 dia inteiro": {
+  "assinatura": "694b291bce4ff651",
+  "data": "2027-05-11",
+  "evento": {
+   "data": "2027-05-11",
+   "empresa": "TRACK FIELD",
+   "evento": "Call 1Q27",
+   "extras": {
+    "entregue": "2026-12-10 17:25:36",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "TFCO4",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "292ffa97d4f35a2f6cb2@retail-calendar"
+ },
+ "TFCO4 call 2Q27 dia inteiro": {
+  "assinatura": "bc4826d7fde0f7c3",
+  "data": "2027-08-12",
+  "evento": {
+   "data": "2027-08-12",
+   "empresa": "TRACK FIELD",
+   "evento": "Call 2Q27",
+   "extras": {
+    "entregue": "2026-12-10 17:25:36",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "TFCO4",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "452b8796a0b8c9975cce@retail-calendar"
+ },
+ "TFCO4 call 3Q27 dia inteiro": {
+  "assinatura": "fb5414b3c969d108",
+  "data": "2027-11-12",
+  "evento": {
+   "data": "2027-11-12",
+   "empresa": "TRACK FIELD",
+   "evento": "Call 3Q27",
+   "extras": {
+    "entregue": "2026-12-10 17:25:36",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "TFCO4",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "422acf983944abbb7571@retail-calendar"
+ },
+ "TFCO4 call 4Q26 dia inteiro": {
+  "assinatura": "017b995931f1a075",
+  "data": "2027-03-09",
+  "evento": {
+   "data": "2027-03-09",
+   "empresa": "TRACK FIELD",
+   "evento": "Call 4Q26",
+   "extras": {
+    "entregue": "2026-12-10 17:25:36",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "TFCO4",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "0c6429e968cb405c9c70@retail-calendar"
+ },
+ "TFCO4 resultado 1Q27": {
+  "assinatura": "42c5ee0155d10227",
+  "data": "2027-05-10",
+  "evento": {
+   "data": "2027-05-10",
+   "empresa": "TRACK FIELD",
+   "evento": "Resultado 1Q27",
+   "extras": {
+    "entregue": "2026-12-10 17:25:36",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "TFCO4",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "b002b0487edf04dfc807@retail-calendar"
+ },
+ "TFCO4 resultado 2Q27": {
+  "assinatura": "314211b06e7b3499",
+  "data": "2027-08-11",
+  "evento": {
+   "data": "2027-08-11",
+   "empresa": "TRACK FIELD",
+   "evento": "Resultado 2Q27",
+   "extras": {
+    "entregue": "2026-12-10 17:25:36",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "TFCO4",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "079bf0147113f48094c7@retail-calendar"
+ },
+ "TFCO4 resultado 3Q27": {
+  "assinatura": "b31619a2da852337",
+  "data": "2027-11-11",
+  "evento": {
+   "data": "2027-11-11",
+   "empresa": "TRACK FIELD",
+   "evento": "Resultado 3Q27",
+   "extras": {
+    "entregue": "2026-12-10 17:25:36",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "TFCO4",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "7e445c6691fc0c886b4e@retail-calendar"
+ },
+ "TFCO4 resultado 4Q26": {
+  "assinatura": "f371627b5cadbb2e",
+  "data": "2027-03-08",
+  "evento": {
+   "data": "2027-03-08",
+   "empresa": "TRACK FIELD",
+   "evento": "Resultado 4Q26",
+   "extras": {
+    "entregue": "2026-12-10 17:25:36",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "TFCO4",
+   "visto_em": "2026-12-10T23:53:26Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "271057a2e674aefeb7a6@retail-calendar"
  },
  "VULC3 call 1Q27 dia inteiro": {
   "assinatura": "b751db5c71b82be8",
