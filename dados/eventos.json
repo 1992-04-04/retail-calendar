@@ -1285,8 +1285,7 @@
     "periodo": "",
     "visto_em": "2026-12-10T16:19:57Z",
     "extras": {
-      "fonte": "CVM",
-      "entregue": "2026-12-10 09:47:35"
+      "fonte": "RI"
     }
   },
   {
@@ -1315,6 +1314,19 @@
     }
   },
   {
+    "ticker": "RADL3",
+    "empresa": "RAIADROGASIL",
+    "evento": "Resultado 4Q26",
+    "data": "2027-03-02",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T20:11:39Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 13:49:26"
+    }
+  },
+  {
     "ticker": "SE",
     "empresa": "Sea Limited",
     "evento": "Resultado 4Q26 (estimado)",
@@ -1335,6 +1347,19 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-07 18:27:58"
+    }
+  },
+  {
+    "ticker": "RADL3",
+    "empresa": "RAIADROGASIL",
+    "evento": "Call 4Q26",
+    "data": "2027-03-03",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T20:11:39Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 13:49:26"
     }
   },
   {
@@ -1505,6 +1530,19 @@
     }
   },
   {
+    "ticker": "RADL3",
+    "empresa": "RAIADROGASIL",
+    "evento": "Resultado 1Q27",
+    "data": "2027-05-04",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T20:11:39Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 13:49:26"
+    }
+  },
+  {
     "ticker": "VULC3",
     "empresa": "VULCABRAS",
     "evento": "Resultado 1Q27",
@@ -1528,6 +1566,19 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-09 18:12:46"
+    }
+  },
+  {
+    "ticker": "RADL3",
+    "empresa": "RAIADROGASIL",
+    "evento": "Call 1Q27",
+    "data": "2027-05-05",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T20:11:39Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 13:49:26"
     }
   },
   {
@@ -1678,8 +1729,7 @@
     "periodo": "",
     "visto_em": "2026-12-10T16:19:57Z",
     "extras": {
-      "fonte": "CVM",
-      "entregue": "2026-12-10 09:47:35"
+      "fonte": "RI"
     }
   },
   {
@@ -1798,6 +1848,19 @@
     }
   },
   {
+    "ticker": "RADL3",
+    "empresa": "RAIADROGASIL",
+    "evento": "Resultado 2Q27",
+    "data": "2027-08-03",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T20:11:39Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 13:49:26"
+    }
+  },
+  {
     "ticker": "VULC3",
     "empresa": "VULCABRAS",
     "evento": "Resultado 2Q27",
@@ -1808,6 +1871,19 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-07 18:27:58"
+    }
+  },
+  {
+    "ticker": "RADL3",
+    "empresa": "RAIADROGASIL",
+    "evento": "Call 2Q27",
+    "data": "2027-08-04",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T20:11:39Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 13:49:26"
     }
   },
   {
@@ -2047,8 +2123,7 @@
     "periodo": "",
     "visto_em": "2026-12-10T16:19:57Z",
     "extras": {
-      "fonte": "CVM",
-      "entregue": "2026-12-10 09:47:35"
+      "fonte": "RI"
     }
   },
   {
@@ -2193,6 +2268,19 @@
     }
   },
   {
+    "ticker": "RADL3",
+    "empresa": "RAIADROGASIL",
+    "evento": "Resultado 3Q27",
+    "data": "2027-11-09",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T20:11:39Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 13:49:26"
+    }
+  },
+  {
     "ticker": "RIAA3",
     "empresa": "RIACHUELO",
     "evento": "Call 3Q27",
@@ -2271,6 +2359,19 @@
     }
   },
   {
+    "ticker": "RADL3",
+    "empresa": "RAIADROGASIL",
+    "evento": "Call 3Q27",
+    "data": "2027-11-10",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T20:11:39Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 13:49:26"
+    }
+  },
+  {
     "ticker": "VULC3",
     "empresa": "VULCABRAS",
     "evento": "Call 3Q27",
@@ -2317,8 +2418,7 @@
     "periodo": "",
     "visto_em": "2026-12-10T16:19:57Z",
     "extras": {
-      "fonte": "CVM",
-      "entregue": "2026-12-10 09:47:35"
+      "fonte": "RI"
     }
   },
   {

@@ -584,5 +584,15 @@
   "call 2Q27": "2027-08-12",
   "call 3Q27": "2027-11-11",
   "call 4Q26": "2027-02-26"
+ },
+ "v4 https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1599203": {
+  "1Q27": "2027-05-04",
+  "2Q27": "2027-08-03",
+  "3Q27": "2027-11-09",
+  "4Q26": "2027-03-02",
+  "call 1Q27": "2027-05-05",
+  "call 2Q27": "2027-08-04",
+  "call 3Q27": "2027-11-10",
+  "call 4Q26": "2027-03-03"
  }
 }

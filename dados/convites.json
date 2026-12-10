@@ -1448,6 +1448,198 @@
   "sequencia": 0,
   "uid": "beae9e43da5fe56741e3@retail-calendar"
  },
+ "RADL3 call 1Q27 dia inteiro": {
+  "assinatura": "07113436c8e202f8",
+  "data": "2027-05-05",
+  "evento": {
+   "data": "2027-05-05",
+   "empresa": "RAIADROGASIL",
+   "evento": "Call 1Q27",
+   "extras": {
+    "entregue": "2026-12-10 13:49:26",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "RADL3",
+   "visto_em": "2026-12-10T20:11:39Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "13e80e73381b5d445ca5@retail-calendar"
+ },
+ "RADL3 call 2Q27 dia inteiro": {
+  "assinatura": "df2907e9a2022b53",
+  "data": "2027-08-04",
+  "evento": {
+   "data": "2027-08-04",
+   "empresa": "RAIADROGASIL",
+   "evento": "Call 2Q27",
+   "extras": {
+    "entregue": "2026-12-10 13:49:26",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "RADL3",
+   "visto_em": "2026-12-10T20:11:39Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "5191721f34cddf49167a@retail-calendar"
+ },
+ "RADL3 call 3Q27 dia inteiro": {
+  "assinatura": "2d63a94129775609",
+  "data": "2027-11-10",
+  "evento": {
+   "data": "2027-11-10",
+   "empresa": "RAIADROGASIL",
+   "evento": "Call 3Q27",
+   "extras": {
+    "entregue": "2026-12-10 13:49:26",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "RADL3",
+   "visto_em": "2026-12-10T20:11:39Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "e3655328b2534c8b3f56@retail-calendar"
+ },
+ "RADL3 call 4Q26 dia inteiro": {
+  "assinatura": "81ee753482dc6baa",
+  "data": "2027-03-03",
+  "evento": {
+   "data": "2027-03-03",
+   "empresa": "RAIADROGASIL",
+   "evento": "Call 4Q26",
+   "extras": {
+    "entregue": "2026-12-10 13:49:26",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "RADL3",
+   "visto_em": "2026-12-10T20:11:39Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "3614e0faa9e1e52517a5@retail-calendar"
+ },
+ "RADL3 resultado 1Q27": {
+  "assinatura": "fe6065ed47b557ec",
+  "data": "2027-05-04",
+  "evento": {
+   "data": "2027-05-04",
+   "empresa": "RAIADROGASIL",
+   "evento": "Resultado 1Q27",
+   "extras": {
+    "entregue": "2026-12-10 13:49:26",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "RADL3",
+   "visto_em": "2026-12-10T20:11:39Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "b6609949d9fec0e43e96@retail-calendar"
+ },
+ "RADL3 resultado 2Q27": {
+  "assinatura": "67f6745ccb1268b4",
+  "data": "2027-08-03",
+  "evento": {
+   "data": "2027-08-03",
+   "empresa": "RAIADROGASIL",
+   "evento": "Resultado 2Q27",
+   "extras": {
+    "entregue": "2026-12-10 13:49:26",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "RADL3",
+   "visto_em": "2026-12-10T20:11:39Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "822d33c10f9240f86d61@retail-calendar"
+ },
+ "RADL3 resultado 3Q27": {
+  "assinatura": "bec8092f71252ae5",
+  "data": "2027-11-09",
+  "evento": {
+   "data": "2027-11-09",
+   "empresa": "RAIADROGASIL",
+   "evento": "Resultado 3Q27",
+   "extras": {
+    "entregue": "2026-12-10 13:49:26",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "RADL3",
+   "visto_em": "2026-12-10T20:11:39Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "f437eb54c8ca066f615e@retail-calendar"
+ },
+ "RADL3 resultado 4Q26": {
+  "assinatura": "c96518c2b024ac7a",
+  "data": "2027-03-02",
+  "evento": {
+   "data": "2027-03-02",
+   "empresa": "RAIADROGASIL",
+   "evento": "Resultado 4Q26",
+   "extras": {
+    "entregue": "2026-12-10 13:49:26",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "RADL3",
+   "visto_em": "2026-12-10T20:11:39Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "0e5560192f4aceab0896@retail-calendar"
+ },
  "RIAA3 call 1Q27 dia inteiro": {
   "assinatura": "1fa5e50875243d3f",
   "data": "2027-05-06",
