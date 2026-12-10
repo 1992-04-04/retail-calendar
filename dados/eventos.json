@@ -1238,6 +1238,19 @@
     }
   },
   {
+    "ticker": "AZZA3",
+    "empresa": "AZZAS 2154",
+    "evento": "Resultado 4Q26",
+    "data": "2027-02-25",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T16:19:57Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 09:47:35"
+    }
+  },
+  {
     "ticker": "GMAT3",
     "empresa": "GRUPO MATEUS",
     "evento": "Resultado 4Q26",
@@ -1261,6 +1274,19 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-03 15:05:47"
+    }
+  },
+  {
+    "ticker": "AZZA3",
+    "empresa": "AZZAS 2154",
+    "evento": "Call 4Q26",
+    "data": "2027-02-26",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T16:19:57Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 09:47:35"
     }
   },
   {
@@ -1556,6 +1582,19 @@
     }
   },
   {
+    "ticker": "AZZA3",
+    "empresa": "AZZAS 2154",
+    "evento": "Resultado 1Q27",
+    "data": "2027-05-06",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T16:19:57Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 09:47:35"
+    }
+  },
+  {
     "ticker": "LJQQ3",
     "empresa": "QUERO-QUERO",
     "evento": "Call 1Q27",
@@ -1628,6 +1667,19 @@
     "visto_em": "2026-12-02T20:47:07Z",
     "extras": {
       "fonte": "RI"
+    }
+  },
+  {
+    "ticker": "AZZA3",
+    "empresa": "AZZAS 2154",
+    "evento": "Call 1Q27",
+    "data": "2027-05-07",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T16:19:57Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 09:47:35"
     }
   },
   {
@@ -1948,6 +2000,19 @@
     }
   },
   {
+    "ticker": "AZZA3",
+    "empresa": "AZZAS 2154",
+    "evento": "Resultado 2Q27",
+    "data": "2027-08-11",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T16:19:57Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 09:47:35"
+    }
+  },
+  {
     "ticker": "GMAT3",
     "empresa": "GRUPO MATEUS",
     "evento": "Call 2Q27",
@@ -1971,6 +2036,19 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-09 18:32:25"
+    }
+  },
+  {
+    "ticker": "AZZA3",
+    "empresa": "AZZAS 2154",
+    "evento": "Call 2Q27",
+    "data": "2027-08-12",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T16:19:57Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 09:47:35"
     }
   },
   {
@@ -2154,6 +2232,19 @@
     }
   },
   {
+    "ticker": "AZZA3",
+    "empresa": "AZZAS 2154",
+    "evento": "Resultado 3Q27",
+    "data": "2027-11-10",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T16:19:57Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 09:47:35"
+    }
+  },
+  {
     "ticker": "GMAT3",
     "empresa": "GRUPO MATEUS",
     "evento": "Call 3Q27",
@@ -2215,6 +2306,19 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-02 16:15:45"
+    }
+  },
+  {
+    "ticker": "AZZA3",
+    "empresa": "AZZAS 2154",
+    "evento": "Call 3Q27",
+    "data": "2027-11-11",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-10T16:19:57Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-10 09:47:35"
     }
   },
   {

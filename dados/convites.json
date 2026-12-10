@@ -379,6 +379,198 @@
   "sequencia": 0,
   "uid": "eaea24570f0bb6b8c1d3@retail-calendar"
  },
+ "AZZA3 call 1Q27 dia inteiro": {
+  "assinatura": "65dbf2945fb4cc5e",
+  "data": "2027-05-07",
+  "evento": {
+   "data": "2027-05-07",
+   "empresa": "AZZAS 2154",
+   "evento": "Call 1Q27",
+   "extras": {
+    "entregue": "2026-12-10 09:47:35",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "AZZA3",
+   "visto_em": "2026-12-10T16:19:57Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "2db2d49fb9444f5cab56@retail-calendar"
+ },
+ "AZZA3 call 2Q27 dia inteiro": {
+  "assinatura": "e253d2330dd16ec5",
+  "data": "2027-08-12",
+  "evento": {
+   "data": "2027-08-12",
+   "empresa": "AZZAS 2154",
+   "evento": "Call 2Q27",
+   "extras": {
+    "entregue": "2026-12-10 09:47:35",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "AZZA3",
+   "visto_em": "2026-12-10T16:19:57Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "e2683faf2f7b81c94d1f@retail-calendar"
+ },
+ "AZZA3 call 3Q27 dia inteiro": {
+  "assinatura": "bd28c5f6258efa03",
+  "data": "2027-11-11",
+  "evento": {
+   "data": "2027-11-11",
+   "empresa": "AZZAS 2154",
+   "evento": "Call 3Q27",
+   "extras": {
+    "entregue": "2026-12-10 09:47:35",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "AZZA3",
+   "visto_em": "2026-12-10T16:19:57Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "70f2f65ed0ec469b4478@retail-calendar"
+ },
+ "AZZA3 call 4Q26 dia inteiro": {
+  "assinatura": "7f10fb23cecde792",
+  "data": "2027-02-26",
+  "evento": {
+   "data": "2027-02-26",
+   "empresa": "AZZAS 2154",
+   "evento": "Call 4Q26",
+   "extras": {
+    "entregue": "2026-12-10 09:47:35",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "AZZA3",
+   "visto_em": "2026-12-10T16:19:57Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "2d8ef755554ce7ae81d6@retail-calendar"
+ },
+ "AZZA3 resultado 1Q27": {
+  "assinatura": "76be9a1f1d6e2a18",
+  "data": "2027-05-06",
+  "evento": {
+   "data": "2027-05-06",
+   "empresa": "AZZAS 2154",
+   "evento": "Resultado 1Q27",
+   "extras": {
+    "entregue": "2026-12-10 09:47:35",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "AZZA3",
+   "visto_em": "2026-12-10T16:19:57Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "1809632d5980cd11c605@retail-calendar"
+ },
+ "AZZA3 resultado 2Q27": {
+  "assinatura": "77dcb3d50e7b00f4",
+  "data": "2027-08-11",
+  "evento": {
+   "data": "2027-08-11",
+   "empresa": "AZZAS 2154",
+   "evento": "Resultado 2Q27",
+   "extras": {
+    "entregue": "2026-12-10 09:47:35",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "AZZA3",
+   "visto_em": "2026-12-10T16:19:57Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "1a94d5e82cb26e09cb2a@retail-calendar"
+ },
+ "AZZA3 resultado 3Q27": {
+  "assinatura": "1668ce0cc432be35",
+  "data": "2027-11-10",
+  "evento": {
+   "data": "2027-11-10",
+   "empresa": "AZZAS 2154",
+   "evento": "Resultado 3Q27",
+   "extras": {
+    "entregue": "2026-12-10 09:47:35",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "AZZA3",
+   "visto_em": "2026-12-10T16:19:57Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "15ce71716b1fec97104e@retail-calendar"
+ },
+ "AZZA3 resultado 4Q26": {
+  "assinatura": "41e24e8ea6a3a823",
+  "data": "2027-02-25",
+  "evento": {
+   "data": "2027-02-25",
+   "empresa": "AZZAS 2154",
+   "evento": "Resultado 4Q26",
+   "extras": {
+    "entregue": "2026-12-10 09:47:35",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "AZZA3",
+   "visto_em": "2026-12-10T16:19:57Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "d9190238e058f673d78f@retail-calendar"
+ },
  "CA resultado 4Q26": {
   "assinatura": "15f16802e67e3178",
   "data": "2027-02-16",
