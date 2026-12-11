@@ -968,6 +968,198 @@
   "sequencia": 0,
   "uid": "a3c59ead0c2ea130601e@retail-calendar"
  },
+ "DMVF3 call 1Q27 dia inteiro": {
+  "assinatura": "76a4e119ff0bc8b4",
+  "data": "2027-05-06",
+  "evento": {
+   "data": "2027-05-06",
+   "empresa": "D1000VFARMA",
+   "evento": "Call 1Q27",
+   "extras": {
+    "entregue": "2026-12-11 08:00:08",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "DMVF3",
+   "visto_em": "2026-12-11T12:05:23Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "a21731e5ec4a1a29f723@retail-calendar"
+ },
+ "DMVF3 call 2Q27 dia inteiro": {
+  "assinatura": "f71dee86d00649ce",
+  "data": "2027-08-04",
+  "evento": {
+   "data": "2027-08-04",
+   "empresa": "D1000VFARMA",
+   "evento": "Call 2Q27",
+   "extras": {
+    "entregue": "2026-12-11 08:00:08",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "DMVF3",
+   "visto_em": "2026-12-11T12:05:23Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "ba832fdd684c0a8daf25@retail-calendar"
+ },
+ "DMVF3 call 3Q27 dia inteiro": {
+  "assinatura": "e76a6db9c800e098",
+  "data": "2027-11-10",
+  "evento": {
+   "data": "2027-11-10",
+   "empresa": "D1000VFARMA",
+   "evento": "Call 3Q27",
+   "extras": {
+    "entregue": "2026-12-11 08:00:08",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "DMVF3",
+   "visto_em": "2026-12-11T12:05:23Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "c8700d3d2688ec2c4325@retail-calendar"
+ },
+ "DMVF3 call 4Q26 dia inteiro": {
+  "assinatura": "046e4ca2c59899ca",
+  "data": "2027-03-17",
+  "evento": {
+   "data": "2027-03-17",
+   "empresa": "D1000VFARMA",
+   "evento": "Call 4Q26",
+   "extras": {
+    "entregue": "2026-12-11 08:00:08",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "DMVF3",
+   "visto_em": "2026-12-11T12:05:23Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "dc4f7cff90261c247bc6@retail-calendar"
+ },
+ "DMVF3 resultado 1Q27": {
+  "assinatura": "d5accf11cc3145a2",
+  "data": "2027-05-05",
+  "evento": {
+   "data": "2027-05-05",
+   "empresa": "D1000VFARMA",
+   "evento": "Resultado 1Q27",
+   "extras": {
+    "entregue": "2026-12-11 08:00:08",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "DMVF3",
+   "visto_em": "2026-12-11T12:05:23Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "73f9cd16bb4cf40ff546@retail-calendar"
+ },
+ "DMVF3 resultado 2Q27": {
+  "assinatura": "0b3cefd7be65156b",
+  "data": "2027-08-03",
+  "evento": {
+   "data": "2027-08-03",
+   "empresa": "D1000VFARMA",
+   "evento": "Resultado 2Q27",
+   "extras": {
+    "entregue": "2026-12-11 08:00:08",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "DMVF3",
+   "visto_em": "2026-12-11T12:05:23Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "efa9266aed308fe4efb0@retail-calendar"
+ },
+ "DMVF3 resultado 3Q27": {
+  "assinatura": "3c4633647f596004",
+  "data": "2027-11-09",
+  "evento": {
+   "data": "2027-11-09",
+   "empresa": "D1000VFARMA",
+   "evento": "Resultado 3Q27",
+   "extras": {
+    "entregue": "2026-12-11 08:00:08",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "DMVF3",
+   "visto_em": "2026-12-11T12:05:23Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "09157c942e79cb426b70@retail-calendar"
+ },
+ "DMVF3 resultado 4Q26": {
+  "assinatura": "009fe5d74c5ed1d4",
+  "data": "2027-03-16",
+  "evento": {
+   "data": "2027-03-16",
+   "empresa": "D1000VFARMA",
+   "evento": "Resultado 4Q26",
+   "extras": {
+    "entregue": "2026-12-11 08:00:08",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "DMVF3",
+   "visto_em": "2026-12-11T12:05:23Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "73489c02deafbe1b4bf9@retail-calendar"
+ },
  "GMAT3 call 1Q27 dia inteiro": {
   "assinatura": "82de1d3e3f7a70b7",
   "data": "2027-05-12",
@@ -3380,6 +3572,198 @@
   ],
   "sequencia": 0,
   "uid": "271057a2e674aefeb7a6@retail-calendar"
+ },
+ "VIVA3 call 1Q27 dia inteiro": {
+  "assinatura": "ad43dcb198526119",
+  "data": "2027-05-06",
+  "evento": {
+   "data": "2027-05-06",
+   "empresa": "VIVARA S.A.",
+   "evento": "Call 1Q27",
+   "extras": {
+    "entregue": "2026-12-11 08:00:08",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "VIVA3",
+   "visto_em": "2026-12-11T12:05:23Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "df76adb27d263f2c1c4e@retail-calendar"
+ },
+ "VIVA3 call 2Q27 dia inteiro": {
+  "assinatura": "fe1177607d546ad0",
+  "data": "2027-08-10",
+  "evento": {
+   "data": "2027-08-10",
+   "empresa": "VIVARA S.A.",
+   "evento": "Call 2Q27",
+   "extras": {
+    "entregue": "2026-12-11 08:00:08",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "VIVA3",
+   "visto_em": "2026-12-11T12:05:23Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "7d7d96df2d1f4255b9e3@retail-calendar"
+ },
+ "VIVA3 call 3Q27 dia inteiro": {
+  "assinatura": "1104a504baec7850",
+  "data": "2027-11-10",
+  "evento": {
+   "data": "2027-11-10",
+   "empresa": "VIVARA S.A.",
+   "evento": "Call 3Q27",
+   "extras": {
+    "entregue": "2026-12-11 08:00:08",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "VIVA3",
+   "visto_em": "2026-12-11T12:05:23Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "ec953b6252d175c7ed46@retail-calendar"
+ },
+ "VIVA3 call 4Q26 dia inteiro": {
+  "assinatura": "d41c1fa6476c7d00",
+  "data": "2027-03-05",
+  "evento": {
+   "data": "2027-03-05",
+   "empresa": "VIVARA S.A.",
+   "evento": "Call 4Q26",
+   "extras": {
+    "entregue": "2026-12-11 08:00:08",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "VIVA3",
+   "visto_em": "2026-12-11T12:05:23Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "e374fc9bde9ad5e38c2f@retail-calendar"
+ },
+ "VIVA3 resultado 1Q27": {
+  "assinatura": "22d1f01553f20b1e",
+  "data": "2027-05-05",
+  "evento": {
+   "data": "2027-05-05",
+   "empresa": "VIVARA S.A.",
+   "evento": "Resultado 1Q27",
+   "extras": {
+    "entregue": "2026-12-11 08:00:08",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "VIVA3",
+   "visto_em": "2026-12-11T12:05:23Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "b8944378291f9cfc37b4@retail-calendar"
+ },
+ "VIVA3 resultado 2Q27": {
+  "assinatura": "fa3c87462467a143",
+  "data": "2027-08-09",
+  "evento": {
+   "data": "2027-08-09",
+   "empresa": "VIVARA S.A.",
+   "evento": "Resultado 2Q27",
+   "extras": {
+    "entregue": "2026-12-11 08:00:08",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "VIVA3",
+   "visto_em": "2026-12-11T12:05:23Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "bd806667d884ffd410a9@retail-calendar"
+ },
+ "VIVA3 resultado 3Q27": {
+  "assinatura": "3dd10e9abd075bfa",
+  "data": "2027-11-09",
+  "evento": {
+   "data": "2027-11-09",
+   "empresa": "VIVARA S.A.",
+   "evento": "Resultado 3Q27",
+   "extras": {
+    "entregue": "2026-12-11 08:00:08",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "VIVA3",
+   "visto_em": "2026-12-11T12:05:23Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "bc5bf4702735a9b4726c@retail-calendar"
+ },
+ "VIVA3 resultado 4Q26": {
+  "assinatura": "9b6dc7a7f4029d2f",
+  "data": "2027-03-04",
+  "evento": {
+   "data": "2027-03-04",
+   "empresa": "VIVARA S.A.",
+   "evento": "Resultado 4Q26",
+   "extras": {
+    "entregue": "2026-12-11 08:00:08",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "VIVA3",
+   "visto_em": "2026-12-11T12:05:23Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "79b50d2d001afc255e68@retail-calendar"
  },
  "VULC3 call 1Q27 dia inteiro": {
   "assinatura": "b751db5c71b82be8",

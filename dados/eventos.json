@@ -1440,6 +1440,19 @@
     }
   },
   {
+    "ticker": "VIVA3",
+    "empresa": "VIVARA S.A.",
+    "evento": "Resultado 4Q26",
+    "data": "2027-03-04",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-11T12:05:23Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-11 08:00:08"
+    }
+  },
+  {
     "ticker": "LJQQ3",
     "empresa": "QUERO-QUERO",
     "evento": "Call 4Q26",
@@ -1449,6 +1462,19 @@
     "visto_em": "2026-12-09T23:43:40Z",
     "extras": {
       "fonte": "RI"
+    }
+  },
+  {
+    "ticker": "VIVA3",
+    "empresa": "VIVARA S.A.",
+    "evento": "Call 4Q26",
+    "data": "2027-03-05",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-11T12:05:23Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-11 08:00:08"
     }
   },
   {
@@ -1512,8 +1538,7 @@
     "periodo": "",
     "visto_em": "2026-12-10T23:53:26Z",
     "extras": {
-      "fonte": "CVM",
-      "entregue": "2026-12-10 17:25:36"
+      "fonte": "RI"
     }
   },
   {
@@ -1582,6 +1607,19 @@
     }
   },
   {
+    "ticker": "DMVF3",
+    "empresa": "D1000VFARMA",
+    "evento": "Resultado 4Q26",
+    "data": "2027-03-16",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-11T12:05:23Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-11 08:00:08"
+    }
+  },
+  {
     "ticker": "NATU3",
     "empresa": "NATURA",
     "evento": "Call 4Q26",
@@ -1630,6 +1668,19 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-10 17:28:01"
+    }
+  },
+  {
+    "ticker": "DMVF3",
+    "empresa": "D1000VFARMA",
+    "evento": "Call 4Q26",
+    "data": "2027-03-17",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-11T12:05:23Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-11 08:00:08"
     }
   },
   {
@@ -1749,6 +1800,19 @@
     }
   },
   {
+    "ticker": "DMVF3",
+    "empresa": "D1000VFARMA",
+    "evento": "Resultado 1Q27",
+    "data": "2027-05-05",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-11T12:05:23Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-11 08:00:08"
+    }
+  },
+  {
     "ticker": "LJQQ3",
     "empresa": "QUERO-QUERO",
     "evento": "Resultado 1Q27",
@@ -1814,6 +1878,19 @@
     }
   },
   {
+    "ticker": "VIVA3",
+    "empresa": "VIVARA S.A.",
+    "evento": "Resultado 1Q27",
+    "data": "2027-05-05",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-11T12:05:23Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-11 08:00:08"
+    }
+  },
+  {
     "ticker": "VULC3",
     "empresa": "VULCABRAS",
     "evento": "Call 1Q27",
@@ -1861,6 +1938,19 @@
     "visto_em": "2026-12-10T23:53:26Z",
     "extras": {
       "fonte": "RI"
+    }
+  },
+  {
+    "ticker": "DMVF3",
+    "empresa": "D1000VFARMA",
+    "evento": "Call 1Q27",
+    "data": "2027-05-06",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-11T12:05:23Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-11 08:00:08"
     }
   },
   {
@@ -1937,6 +2027,19 @@
     "extras": {
       "fonte": "RI",
       "fim": "12:00"
+    }
+  },
+  {
+    "ticker": "VIVA3",
+    "empresa": "VIVARA S.A.",
+    "evento": "Call 1Q27",
+    "data": "2027-05-06",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-11T12:05:23Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-11 08:00:08"
     }
   },
   {
@@ -2061,8 +2164,7 @@
     "periodo": "",
     "visto_em": "2026-12-10T23:53:26Z",
     "extras": {
-      "fonte": "CVM",
-      "entregue": "2026-12-10 17:25:36"
+      "fonte": "RI"
     }
   },
   {
@@ -2169,6 +2271,19 @@
     }
   },
   {
+    "ticker": "DMVF3",
+    "empresa": "D1000VFARMA",
+    "evento": "Resultado 2Q27",
+    "data": "2027-08-03",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-11T12:05:23Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-11 08:00:08"
+    }
+  },
+  {
     "ticker": "PFRM3",
     "empresa": "PROFARMA",
     "evento": "Resultado 2Q27",
@@ -2231,6 +2346,19 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-10 19:16:53"
+    }
+  },
+  {
+    "ticker": "DMVF3",
+    "empresa": "D1000VFARMA",
+    "evento": "Call 2Q27",
+    "data": "2027-08-04",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-11T12:05:23Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-11 08:00:08"
     }
   },
   {
@@ -2462,6 +2590,19 @@
     }
   },
   {
+    "ticker": "VIVA3",
+    "empresa": "VIVARA S.A.",
+    "evento": "Resultado 2Q27",
+    "data": "2027-08-09",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-11T12:05:23Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-11 08:00:08"
+    }
+  },
+  {
     "ticker": "GMAT3",
     "empresa": "GRUPO MATEUS",
     "evento": "Resultado 2Q27",
@@ -2484,6 +2625,19 @@
     "visto_em": "2026-12-09T12:16:34Z",
     "extras": {
       "fonte": "RI"
+    }
+  },
+  {
+    "ticker": "VIVA3",
+    "empresa": "VIVARA S.A.",
+    "evento": "Call 2Q27",
+    "data": "2027-08-10",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-11T12:05:23Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-11 08:00:08"
     }
   },
   {
@@ -2584,8 +2738,7 @@
     "periodo": "",
     "visto_em": "2026-12-10T23:53:26Z",
     "extras": {
-      "fonte": "CVM",
-      "entregue": "2026-12-10 17:25:36"
+      "fonte": "RI"
     }
   },
   {
@@ -2782,6 +2935,19 @@
     }
   },
   {
+    "ticker": "DMVF3",
+    "empresa": "D1000VFARMA",
+    "evento": "Resultado 3Q27",
+    "data": "2027-11-09",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-11T12:05:23Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-11 08:00:08"
+    }
+  },
+  {
     "ticker": "GMAT3",
     "empresa": "GRUPO MATEUS",
     "evento": "Resultado 3Q27",
@@ -2847,6 +3013,19 @@
     }
   },
   {
+    "ticker": "VIVA3",
+    "empresa": "VIVARA S.A.",
+    "evento": "Resultado 3Q27",
+    "data": "2027-11-09",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-11T12:05:23Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-11 08:00:08"
+    }
+  },
+  {
     "ticker": "VULC3",
     "empresa": "VULCABRAS",
     "evento": "Resultado 3Q27",
@@ -2895,6 +3074,19 @@
     "visto_em": "2026-12-10T23:53:26Z",
     "extras": {
       "fonte": "RI"
+    }
+  },
+  {
+    "ticker": "DMVF3",
+    "empresa": "D1000VFARMA",
+    "evento": "Call 3Q27",
+    "data": "2027-11-10",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-11T12:05:23Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-11 08:00:08"
     }
   },
   {
@@ -2947,6 +3139,19 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-10 13:49:26"
+    }
+  },
+  {
+    "ticker": "VIVA3",
+    "empresa": "VIVARA S.A.",
+    "evento": "Call 3Q27",
+    "data": "2027-11-10",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-11T12:05:23Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-11 08:00:08"
     }
   },
   {
@@ -3095,8 +3300,7 @@
     "periodo": "",
     "visto_em": "2026-12-10T23:53:26Z",
     "extras": {
-      "fonte": "CVM",
-      "entregue": "2026-12-10 17:25:36"
+      "fonte": "RI"
     }
   }
 ]
