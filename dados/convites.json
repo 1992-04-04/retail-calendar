@@ -2664,18 +2664,18 @@
   "sequencia": 0,
   "uid": "e3655328b2534c8b3f56@retail-calendar"
  },
- "RADL3 call 4Q26 dia inteiro": {
-  "assinatura": "81ee753482dc6baa",
+ "RADL3 call 4Q26": {
+  "assinatura": "3a6a2cbcd9dd0f00",
   "data": "2027-03-03",
   "evento": {
    "data": "2027-03-03",
    "empresa": "RAIADROGASIL",
    "evento": "Call 4Q26",
    "extras": {
-    "entregue": "2026-12-10 13:49:26",
-    "fonte": "CVM"
+    "fim": "11:30",
+    "fonte": "RI"
    },
-   "hora": null,
+   "hora": "10:00",
    "periodo": "",
    "ticker": "RADL3",
    "visto_em": "2026-12-10T20:11:39Z"
@@ -2686,7 +2686,7 @@
    "eb589560c66d"
   ],
   "sequencia": 0,
-  "uid": "3614e0faa9e1e52517a5@retail-calendar"
+  "uid": "482a159e3f53672c26cb@retail-calendar"
  },
  "RADL3 resultado 1Q27": {
   "assinatura": "fe6065ed47b557ec",

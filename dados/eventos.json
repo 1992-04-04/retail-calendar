@@ -1379,12 +1379,12 @@
     "empresa": "RAIADROGASIL",
     "evento": "Call 4Q26",
     "data": "2027-03-03",
-    "hora": null,
+    "hora": "10:00",
     "periodo": "",
     "visto_em": "2026-12-10T20:11:39Z",
     "extras": {
-      "fonte": "CVM",
-      "entregue": "2026-12-10 13:49:26"
+      "fonte": "RI",
+      "fim": "11:30"
     }
   },
   {
