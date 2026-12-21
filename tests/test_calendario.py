@@ -317,6 +317,12 @@ def test_titulo_no_formato_pedido():
     assert ics.titulo(e) == "TFCO Resultado 3Q26"
     dfp = Evento("LREN3", "LOJAS RENNER", parser.titulo_evento("Padronizadas - DFP", date(2026, 3, 5)), date(2026, 3, 5))
     assert ics.titulo(dfp) == "LREN Resultado 4Q25"
+    # cronograma de 2027 da B3: a DFP aparece só como "Demonstrações Financeiras ... Anuais Completas"
+    nome = "Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas"
+    assert parser.titulo_evento(nome, date(2027, 2, 25)) == "Resultado 4Q26"
+    # a mesma data vinda da CVM vira o mesmo evento (sem duplicar no calendário)
+    b3 = Evento("LREN3", "LOJAS RENNER", parser.titulo_evento(nome, date(2027, 2, 25)), date(2027, 2, 25))
+    assert b3.chave == Evento("LREN3", "LOJAS RENNER", "Resultado 4Q26", date(2027, 2, 25)).chave
 
 
 # --------------------------------------------------------------------------- exterior (MELI)
