@@ -191,27 +191,6 @@
   "sequencia": 0,
   "uid": "933b0eb6548047409bc4@retail-calendar"
  },
- "ALLD3 resultado Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas": {
-  "assinatura": "bdaec77abb68d2ec",
-  "data": "2027-03-18",
-  "evento": {
-   "data": "2027-03-18",
-   "empresa": "ALLIED",
-   "evento": "Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas",
-   "extras": {},
-   "hora": null,
-   "periodo": "",
-   "ticker": "ALLD3",
-   "visto_em": "2026-12-21T19:29:31Z"
-  },
-  "para": [
-   "1a7f01c059d8",
-   "7a8223113896",
-   "eb589560c66d"
-  ],
-  "sequencia": 0,
-  "uid": "b531c278dddedc4243cc@retail-calendar"
- },
  "ASAI3 call 1Q27 dia inteiro": {
   "assinatura": "808d733e2e1e7048",
   "data": "2027-05-07",
@@ -400,27 +379,6 @@
   "sequencia": 0,
   "uid": "eaea24570f0bb6b8c1d3@retail-calendar"
  },
- "ASAI3 resultado Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas": {
-  "assinatura": "3669c8db8810423b",
-  "data": "2027-02-18",
-  "evento": {
-   "data": "2027-02-18",
-   "empresa": "ASSAI",
-   "evento": "Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas",
-   "extras": {},
-   "hora": null,
-   "periodo": "",
-   "ticker": "ASAI3",
-   "visto_em": "2026-12-21T19:29:31Z"
-  },
-  "para": [
-   "1a7f01c059d8",
-   "7a8223113896",
-   "eb589560c66d"
-  ],
-  "sequencia": 0,
-  "uid": "011fa9dbef116bace24b@retail-calendar"
- },
  "AUAU3 call 1Q27 dia inteiro": {
   "assinatura": "75db48ded7608acb",
   "data": "2027-05-13",
@@ -608,27 +566,6 @@
   ],
   "sequencia": 0,
   "uid": "9faf916234b21020fd37@retail-calendar"
- },
- "AUAU3 resultado Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas": {
-  "assinatura": "a5ac453814a394f5",
-  "data": "2027-03-17",
-  "evento": {
-   "data": "2027-03-17",
-   "empresa": "PETZCOBASI",
-   "evento": "Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas",
-   "extras": {},
-   "hora": null,
-   "periodo": "",
-   "ticker": "AUAU3",
-   "visto_em": "2026-12-21T19:29:31Z"
-  },
-  "para": [
-   "1a7f01c059d8",
-   "7a8223113896",
-   "eb589560c66d"
-  ],
-  "sequencia": 0,
-  "uid": "abc1fce91f4fb77c036e@retail-calendar"
  },
  "AZZA3 call 1Q27 dia inteiro": {
   "assinatura": "65dbf2945fb4cc5e",
@@ -821,27 +758,6 @@
   ],
   "sequencia": 0,
   "uid": "d9190238e058f673d78f@retail-calendar"
- },
- "AZZA3 resultado Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas": {
-  "assinatura": "661082d097a78868",
-  "data": "2027-02-25",
-  "evento": {
-   "data": "2027-02-25",
-   "empresa": "AZZAS 2154",
-   "evento": "Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas",
-   "extras": {},
-   "hora": null,
-   "periodo": "",
-   "ticker": "AZZA3",
-   "visto_em": "2026-12-21T19:29:31Z"
-  },
-  "para": [
-   "1a7f01c059d8",
-   "7a8223113896",
-   "eb589560c66d"
-  ],
-  "sequencia": 0,
-  "uid": "03148dc0cdc5cffb0012@retail-calendar"
  },
  "CA resultado 4Q26": {
   "assinatura": "15f16802e67e3178",
@@ -1052,27 +968,6 @@
   "sequencia": 0,
   "uid": "a3c59ead0c2ea130601e@retail-calendar"
  },
- "CEAB3 resultado Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas": {
-  "assinatura": "c4924c8deec65514",
-  "data": "2027-03-02",
-  "evento": {
-   "data": "2027-03-02",
-   "empresa": "CEA MODAS",
-   "evento": "Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas",
-   "extras": {},
-   "hora": null,
-   "periodo": "",
-   "ticker": "CEAB3",
-   "visto_em": "2026-12-21T19:29:31Z"
-  },
-  "para": [
-   "1a7f01c059d8",
-   "7a8223113896",
-   "eb589560c66d"
-  ],
-  "sequencia": 0,
-  "uid": "2a53088a432ac22416cf@retail-calendar"
- },
  "DMVF3 call 1Q27 dia inteiro": {
   "assinatura": "76a4e119ff0bc8b4",
   "data": "2027-05-06",
@@ -1264,27 +1159,6 @@
   ],
   "sequencia": 0,
   "uid": "73489c02deafbe1b4bf9@retail-calendar"
- },
- "DMVF3 resultado Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas": {
-  "assinatura": "9444dbc526a2b735",
-  "data": "2027-03-16",
-  "evento": {
-   "data": "2027-03-16",
-   "empresa": "D1000VFARMA",
-   "evento": "Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas",
-   "extras": {},
-   "hora": null,
-   "periodo": "",
-   "ticker": "DMVF3",
-   "visto_em": "2026-12-21T19:29:31Z"
-  },
-  "para": [
-   "1a7f01c059d8",
-   "7a8223113896",
-   "eb589560c66d"
-  ],
-  "sequencia": 0,
-  "uid": "4c6c46a6c6426034259d@retail-calendar"
  },
  "GMAT3 call 1Q27 dia inteiro": {
   "assinatura": "82de1d3e3f7a70b7",
@@ -1478,27 +1352,6 @@
   "sequencia": 0,
   "uid": "7a4548b1bac6205b06e6@retail-calendar"
  },
- "GMAT3 resultado Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas": {
-  "assinatura": "a59fbd1b581250dc",
-  "data": "2027-02-25",
-  "evento": {
-   "data": "2027-02-25",
-   "empresa": "GRUPO MATEUS",
-   "evento": "Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas",
-   "extras": {},
-   "hora": null,
-   "periodo": "",
-   "ticker": "GMAT3",
-   "visto_em": "2026-12-21T19:29:31Z"
-  },
-  "para": [
-   "1a7f01c059d8",
-   "7a8223113896",
-   "eb589560c66d"
-  ],
-  "sequencia": 0,
-  "uid": "88db5ba873f546555485@retail-calendar"
- },
  "LJQQ3 call 1Q27 dia inteiro": {
   "assinatura": "7eb75bc5ddb80404",
   "data": "2027-05-06",
@@ -1691,27 +1544,6 @@
   "sequencia": 0,
   "uid": "3a2426cf2be7600911c1@retail-calendar"
  },
- "LJQQ3 resultado Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas": {
-  "assinatura": "e28303e9bd78a653",
-  "data": "2027-03-04",
-  "evento": {
-   "data": "2027-03-04",
-   "empresa": "QUERO-QUERO",
-   "evento": "Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas",
-   "extras": {},
-   "hora": null,
-   "periodo": "",
-   "ticker": "LJQQ3",
-   "visto_em": "2026-12-21T19:29:31Z"
-  },
-  "para": [
-   "1a7f01c059d8",
-   "7a8223113896",
-   "eb589560c66d"
-  ],
-  "sequencia": 0,
-  "uid": "52f08f63dd62d90967d1@retail-calendar"
- },
  "LREN3 call 1Q27 dia inteiro": {
   "assinatura": "01b4c8054b33dba6",
   "data": "2027-05-07",
@@ -1899,27 +1731,6 @@
   ],
   "sequencia": 0,
   "uid": "ca337be0904dbd9dd42e@retail-calendar"
- },
- "LREN3 resultado Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas": {
-  "assinatura": "d52b88cb65db1cba",
-  "data": "2027-02-25",
-  "evento": {
-   "data": "2027-02-25",
-   "empresa": "LOJAS RENNER",
-   "evento": "Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas",
-   "extras": {},
-   "hora": null,
-   "periodo": "",
-   "ticker": "LREN3",
-   "visto_em": "2026-12-21T19:29:31Z"
-  },
-  "para": [
-   "1a7f01c059d8",
-   "7a8223113896",
-   "eb589560c66d"
-  ],
-  "sequencia": 0,
-  "uid": "08c39d79fdb261df4dd3@retail-calendar"
  },
  "MELI resultado 1Q27": {
   "assinatura": "8d87c7b9a09d5d39",
@@ -2205,27 +2016,6 @@
   "sequencia": 0,
   "uid": "1f081d34a734a1f1d2a3@retail-calendar"
  },
- "MGLU3 resultado Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas": {
-  "assinatura": "d360933782c07afc",
-  "data": "2027-03-09",
-  "evento": {
-   "data": "2027-03-09",
-   "empresa": "MAGAZ LUIZA",
-   "evento": "Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas",
-   "extras": {},
-   "hora": null,
-   "periodo": "",
-   "ticker": "MGLU3",
-   "visto_em": "2026-12-21T19:29:31Z"
-  },
-  "para": [
-   "1a7f01c059d8",
-   "7a8223113896",
-   "eb589560c66d"
-  ],
-  "sequencia": 0,
-  "uid": "78926b9a4df836e81f31@retail-calendar"
- },
  "NATU3 call 1Q27 dia inteiro": {
   "assinatura": "db3fac92b1031d62",
   "data": "2027-05-11",
@@ -2417,27 +2207,6 @@
   ],
   "sequencia": 0,
   "uid": "beae9e43da5fe56741e3@retail-calendar"
- },
- "NATU3 resultado Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas": {
-  "assinatura": "fc5dff9b24392d8f",
-  "data": "2027-03-15",
-  "evento": {
-   "data": "2027-03-15",
-   "empresa": "NATURA",
-   "evento": "Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas",
-   "extras": {},
-   "hora": null,
-   "periodo": "",
-   "ticker": "NATU3",
-   "visto_em": "2026-12-21T19:29:31Z"
-  },
-  "para": [
-   "1a7f01c059d8",
-   "7a8223113896",
-   "eb589560c66d"
-  ],
-  "sequencia": 0,
-  "uid": "0fe182a08fe7f3f634b8@retail-calendar"
  },
  "PFRM3 call 1Q27 dia inteiro": {
   "assinatura": "879571cb3d55b7ac",
@@ -2631,27 +2400,6 @@
   "sequencia": 0,
   "uid": "a45427878d0ee4b52b08@retail-calendar"
  },
- "PFRM3 resultado Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas": {
-  "assinatura": "63c27f3cdf8004e5",
-  "data": "2027-03-16",
-  "evento": {
-   "data": "2027-03-16",
-   "empresa": "PROFARMA",
-   "evento": "Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas",
-   "extras": {},
-   "hora": null,
-   "periodo": "",
-   "ticker": "PFRM3",
-   "visto_em": "2026-12-21T19:29:31Z"
-  },
-  "para": [
-   "1a7f01c059d8",
-   "7a8223113896",
-   "eb589560c66d"
-  ],
-  "sequencia": 0,
-  "uid": "7ce67022683182a1ebdc@retail-calendar"
- },
  "PGMN3 call 1Q27 dia inteiro": {
   "assinatura": "282f743e1e1b6952",
   "data": "2027-05-04",
@@ -2843,27 +2591,6 @@
   ],
   "sequencia": 0,
   "uid": "483386bf3be15c38fc04@retail-calendar"
- },
- "PGMN3 resultado Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas": {
-  "assinatura": "6dee7a3742953713",
-  "data": "2027-03-08",
-  "evento": {
-   "data": "2027-03-08",
-   "empresa": "PAGUE MENOS",
-   "evento": "Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas",
-   "extras": {},
-   "hora": null,
-   "periodo": "",
-   "ticker": "PGMN3",
-   "visto_em": "2026-12-21T19:29:31Z"
-  },
-  "para": [
-   "1a7f01c059d8",
-   "7a8223113896",
-   "eb589560c66d"
-  ],
-  "sequencia": 0,
-  "uid": "ca3e1c8e0479f3e2899c@retail-calendar"
  },
  "RADL3 call 1Q27 dia inteiro": {
   "assinatura": "07113436c8e202f8",
@@ -3057,27 +2784,6 @@
   "sequencia": 0,
   "uid": "0e5560192f4aceab0896@retail-calendar"
  },
- "RADL3 resultado Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas": {
-  "assinatura": "46de0f230635a5ad",
-  "data": "2027-03-02",
-  "evento": {
-   "data": "2027-03-02",
-   "empresa": "RAIADROGASIL",
-   "evento": "Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas",
-   "extras": {},
-   "hora": null,
-   "periodo": "",
-   "ticker": "RADL3",
-   "visto_em": "2026-12-21T19:29:31Z"
-  },
-  "para": [
-   "1a7f01c059d8",
-   "7a8223113896",
-   "eb589560c66d"
-  ],
-  "sequencia": 0,
-  "uid": "cb8e84ade2079c056edc@retail-calendar"
- },
  "RIAA3 call 1Q27 dia inteiro": {
   "assinatura": "1fa5e50875243d3f",
   "data": "2027-05-06",
@@ -3270,27 +2976,6 @@
   "sequencia": 0,
   "uid": "574a5953a72986bcac29@retail-calendar"
  },
- "RIAA3 resultado Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas": {
-  "assinatura": "33164af46b408bb8",
-  "data": "2027-03-10",
-  "evento": {
-   "data": "2027-03-10",
-   "empresa": "RIACHUELO",
-   "evento": "Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas",
-   "extras": {},
-   "hora": null,
-   "periodo": "",
-   "ticker": "RIAA3",
-   "visto_em": "2026-12-21T19:29:31Z"
-  },
-  "para": [
-   "1a7f01c059d8",
-   "7a8223113896",
-   "eb589560c66d"
-  ],
-  "sequencia": 0,
-  "uid": "d744c3fe2866f5f7db25@retail-calendar"
- },
  "SBFG3 call 1Q27 dia inteiro": {
   "assinatura": "d9705873e09ae053",
   "data": "2027-05-11",
@@ -3482,27 +3167,6 @@
   ],
   "sequencia": 0,
   "uid": "d101fee297741d29ba72@retail-calendar"
- },
- "SBFG3 resultado Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas": {
-  "assinatura": "095c26e4128d3253",
-  "data": "2027-03-15",
-  "evento": {
-   "data": "2027-03-15",
-   "empresa": "GRUPO SBF",
-   "evento": "Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas",
-   "extras": {},
-   "hora": null,
-   "periodo": "",
-   "ticker": "SBFG3",
-   "visto_em": "2026-12-21T19:29:31Z"
-  },
-  "para": [
-   "1a7f01c059d8",
-   "7a8223113896",
-   "eb589560c66d"
-  ],
-  "sequencia": 0,
-  "uid": "327fa38b0e3fed3be611@retail-calendar"
  },
  "SE resultado 4Q26": {
   "assinatura": "8df9c30592d8d4ce",
@@ -3717,27 +3381,6 @@
   "sequencia": 0,
   "uid": "25f0a6a3479bfd45c9c0@retail-calendar"
  },
- "SMFT3 resultado Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas": {
-  "assinatura": "7a89764d92673c8d",
-  "data": "2027-03-03",
-  "evento": {
-   "data": "2027-03-03",
-   "empresa": "SMART FIT",
-   "evento": "Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas",
-   "extras": {},
-   "hora": null,
-   "periodo": "",
-   "ticker": "SMFT3",
-   "visto_em": "2026-12-21T19:29:31Z"
-  },
-  "para": [
-   "1a7f01c059d8",
-   "7a8223113896",
-   "eb589560c66d"
-  ],
-  "sequencia": 0,
-  "uid": "f2d5faf69aa9c613da64@retail-calendar"
- },
  "TFCO4 call 1Q27 dia inteiro": {
   "assinatura": "694b291bce4ff651",
   "data": "2027-05-11",
@@ -3929,27 +3572,6 @@
   ],
   "sequencia": 0,
   "uid": "271057a2e674aefeb7a6@retail-calendar"
- },
- "TFCO4 resultado Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas": {
-  "assinatura": "6fbcce1bc6125167",
-  "data": "2027-03-08",
-  "evento": {
-   "data": "2027-03-08",
-   "empresa": "TRACK FIELD",
-   "evento": "Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas",
-   "extras": {},
-   "hora": null,
-   "periodo": "",
-   "ticker": "TFCO4",
-   "visto_em": "2026-12-21T19:29:31Z"
-  },
-  "para": [
-   "1a7f01c059d8",
-   "7a8223113896",
-   "eb589560c66d"
-  ],
-  "sequencia": 0,
-  "uid": "3d5a9e842f5cde9b7a77@retail-calendar"
  },
  "VIVA3 call 1Q27 dia inteiro": {
   "assinatura": "ad43dcb198526119",
@@ -4143,27 +3765,6 @@
   "sequencia": 0,
   "uid": "79b50d2d001afc255e68@retail-calendar"
  },
- "VIVA3 resultado Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas": {
-  "assinatura": "62bf829746b1083d",
-  "data": "2027-03-04",
-  "evento": {
-   "data": "2027-03-04",
-   "empresa": "VIVARA S.A.",
-   "evento": "Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas",
-   "extras": {},
-   "hora": null,
-   "periodo": "",
-   "ticker": "VIVA3",
-   "visto_em": "2026-12-21T19:29:31Z"
-  },
-  "para": [
-   "1a7f01c059d8",
-   "7a8223113896",
-   "eb589560c66d"
-  ],
-  "sequencia": 0,
-  "uid": "7c6b0f5389fd4b158668@retail-calendar"
- },
  "VULC3 call 1Q27 dia inteiro": {
   "assinatura": "b751db5c71b82be8",
   "data": "2027-05-05",
@@ -4352,26 +3953,5 @@
   ],
   "sequencia": 0,
   "uid": "bf3570615be623c53616@retail-calendar"
- },
- "VULC3 resultado Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas": {
-  "assinatura": "1ae722a206ba6e5f",
-  "data": "2027-03-02",
-  "evento": {
-   "data": "2027-03-02",
-   "empresa": "VULCABRAS",
-   "evento": "Demonstrações Financeiras do Exercício Demonstrações Financeiras Anuais Completas",
-   "extras": {},
-   "hora": null,
-   "periodo": "",
-   "ticker": "VULC3",
-   "visto_em": "2026-12-21T19:29:31Z"
-  },
-  "para": [
-   "1a7f01c059d8",
-   "7a8223113896",
-   "eb589560c66d"
-  ],
-  "sequencia": 0,
-  "uid": "8331f14a867096ed3a3e@retail-calendar"
  }
 }
