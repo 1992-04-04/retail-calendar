@@ -1719,6 +1719,19 @@
     }
   },
   {
+    "ticker": "PNVL3",
+    "empresa": "DIMED",
+    "evento": "Resultado 4Q26",
+    "data": "2027-03-18",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-22T11:24:11Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-22 08:00:29"
+    }
+  },
+  {
     "ticker": "ALLD3",
     "empresa": "ALLIED",
     "evento": "Call 4Q26",
@@ -1729,6 +1742,19 @@
     "extras": {
       "fonte": "RI",
       "link": "#"
+    }
+  },
+  {
+    "ticker": "PNVL3",
+    "empresa": "DIMED",
+    "evento": "Call 4Q26",
+    "data": "2027-03-19",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-22T11:24:11Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-22 08:00:29"
     }
   },
   {
@@ -2000,6 +2026,19 @@
     }
   },
   {
+    "ticker": "PNVL3",
+    "empresa": "DIMED",
+    "evento": "Resultado 1Q27",
+    "data": "2027-05-06",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-22T11:24:11Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-22 08:00:29"
+    }
+  },
+  {
     "ticker": "RIAA3",
     "empresa": "RIACHUELO",
     "evento": "Call 1Q27",
@@ -2071,6 +2110,19 @@
     "visto_em": "2026-12-03T20:47:06Z",
     "extras": {
       "fonte": "RI"
+    }
+  },
+  {
+    "ticker": "PNVL3",
+    "empresa": "DIMED",
+    "evento": "Call 1Q27",
+    "data": "2027-05-07",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-22T11:24:11Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-22 08:00:29"
     }
   },
   {
@@ -2496,6 +2548,19 @@
     }
   },
   {
+    "ticker": "PNVL3",
+    "empresa": "DIMED",
+    "evento": "Resultado 2Q27",
+    "data": "2027-08-05",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-22T11:24:11Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-22 08:00:29"
+    }
+  },
+  {
     "ticker": "RIAA3",
     "empresa": "RIACHUELO",
     "evento": "Call 2Q27",
@@ -2567,6 +2632,19 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-10 19:07:45"
+    }
+  },
+  {
+    "ticker": "PNVL3",
+    "empresa": "DIMED",
+    "evento": "Call 2Q27",
+    "data": "2027-08-06",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-22T11:24:11Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-22 08:00:29"
     }
   },
   {
@@ -2850,6 +2928,19 @@
     }
   },
   {
+    "ticker": "PNVL3",
+    "empresa": "DIMED",
+    "evento": "Resultado 3Q27",
+    "data": "2027-11-04",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-22T11:24:11Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-22 08:00:29"
+    }
+  },
+  {
     "ticker": "SMFT3",
     "empresa": "SMART FIT",
     "evento": "Call 3Q27",
@@ -2885,6 +2976,19 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-10 19:07:45"
+    }
+  },
+  {
+    "ticker": "PNVL3",
+    "empresa": "DIMED",
+    "evento": "Call 3Q27",
+    "data": "2027-11-05",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-22T11:24:11Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-22 08:00:29"
     }
   },
   {

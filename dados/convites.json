@@ -2592,6 +2592,198 @@
   "sequencia": 0,
   "uid": "483386bf3be15c38fc04@retail-calendar"
  },
+ "PNVL3 call 1Q27 dia inteiro": {
+  "assinatura": "63065c8cf5878865",
+  "data": "2027-05-07",
+  "evento": {
+   "data": "2027-05-07",
+   "empresa": "DIMED",
+   "evento": "Call 1Q27",
+   "extras": {
+    "entregue": "2026-12-22 08:00:29",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "PNVL3",
+   "visto_em": "2026-12-22T11:24:11Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "550337e91564ff03876d@retail-calendar"
+ },
+ "PNVL3 call 2Q27 dia inteiro": {
+  "assinatura": "4d432f8c08e84205",
+  "data": "2027-08-06",
+  "evento": {
+   "data": "2027-08-06",
+   "empresa": "DIMED",
+   "evento": "Call 2Q27",
+   "extras": {
+    "entregue": "2026-12-22 08:00:29",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "PNVL3",
+   "visto_em": "2026-12-22T11:24:11Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "977161049204764ef6d6@retail-calendar"
+ },
+ "PNVL3 call 3Q27 dia inteiro": {
+  "assinatura": "f4b8e31a9e88f6b2",
+  "data": "2027-11-05",
+  "evento": {
+   "data": "2027-11-05",
+   "empresa": "DIMED",
+   "evento": "Call 3Q27",
+   "extras": {
+    "entregue": "2026-12-22 08:00:29",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "PNVL3",
+   "visto_em": "2026-12-22T11:24:11Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "6b11f5355e37870389d2@retail-calendar"
+ },
+ "PNVL3 call 4Q26 dia inteiro": {
+  "assinatura": "36c0baee97e87f85",
+  "data": "2027-03-19",
+  "evento": {
+   "data": "2027-03-19",
+   "empresa": "DIMED",
+   "evento": "Call 4Q26",
+   "extras": {
+    "entregue": "2026-12-22 08:00:29",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "PNVL3",
+   "visto_em": "2026-12-22T11:24:11Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "c20980878fdc37d28b1a@retail-calendar"
+ },
+ "PNVL3 resultado 1Q27": {
+  "assinatura": "c0ae740a006b60e1",
+  "data": "2027-05-06",
+  "evento": {
+   "data": "2027-05-06",
+   "empresa": "DIMED",
+   "evento": "Resultado 1Q27",
+   "extras": {
+    "entregue": "2026-12-22 08:00:29",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "PNVL3",
+   "visto_em": "2026-12-22T11:24:11Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "7ae7e1c90bd1cedf2dc2@retail-calendar"
+ },
+ "PNVL3 resultado 2Q27": {
+  "assinatura": "0f9970e6a9b1fb64",
+  "data": "2027-08-05",
+  "evento": {
+   "data": "2027-08-05",
+   "empresa": "DIMED",
+   "evento": "Resultado 2Q27",
+   "extras": {
+    "entregue": "2026-12-22 08:00:29",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "PNVL3",
+   "visto_em": "2026-12-22T11:24:11Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "f7d2b0fadb3059daadd4@retail-calendar"
+ },
+ "PNVL3 resultado 3Q27": {
+  "assinatura": "8a4261603c7f2964",
+  "data": "2027-11-04",
+  "evento": {
+   "data": "2027-11-04",
+   "empresa": "DIMED",
+   "evento": "Resultado 3Q27",
+   "extras": {
+    "entregue": "2026-12-22 08:00:29",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "PNVL3",
+   "visto_em": "2026-12-22T11:24:11Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "d07ea057bc0fc6442e96@retail-calendar"
+ },
+ "PNVL3 resultado 4Q26": {
+  "assinatura": "b8d40dd51b2791ad",
+  "data": "2027-03-18",
+  "evento": {
+   "data": "2027-03-18",
+   "empresa": "DIMED",
+   "evento": "Resultado 4Q26",
+   "extras": {
+    "entregue": "2026-12-22 08:00:29",
+    "fonte": "CVM"
+   },
+   "hora": null,
+   "periodo": "",
+   "ticker": "PNVL3",
+   "visto_em": "2026-12-22T11:24:11Z"
+  },
+  "para": [
+   "1a7f01c059d8",
+   "7a8223113896",
+   "eb589560c66d"
+  ],
+  "sequencia": 0,
+  "uid": "61511779bf28fee5c739@retail-calendar"
+ },
  "RADL3 call 1Q27 dia inteiro": {
   "assinatura": "07113436c8e202f8",
   "data": "2027-05-05",
