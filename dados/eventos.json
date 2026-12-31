@@ -1264,19 +1264,6 @@
     }
   },
   {
-    "ticker": "LREN3",
-    "empresa": "LOJAS RENNER",
-    "evento": "Resultado 4Q26",
-    "data": "2027-02-25",
-    "hora": null,
-    "periodo": "",
-    "visto_em": "2026-12-03T20:47:06Z",
-    "extras": {
-      "fonte": "CVM",
-      "entregue": "2026-12-03 15:05:47"
-    }
-  },
-  {
     "ticker": "AZZA3",
     "empresa": "AZZAS 2154",
     "evento": "Call 4Q26",
@@ -1299,18 +1286,6 @@
     "extras": {
       "fonte": "CVM",
       "entregue": "2026-12-08 18:36:36"
-    }
-  },
-  {
-    "ticker": "LREN3",
-    "empresa": "LOJAS RENNER",
-    "evento": "Call 4Q26",
-    "data": "2027-02-26",
-    "hora": null,
-    "periodo": "",
-    "visto_em": "2026-12-03T20:47:06Z",
-    "extras": {
-      "fonte": "RI"
     }
   },
   {
@@ -1427,6 +1402,19 @@
     }
   },
   {
+    "ticker": "LREN3",
+    "empresa": "LOJAS RENNER",
+    "evento": "Resultado 4Q26",
+    "data": "2027-03-04",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-31T00:05:29Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-30 18:13:26"
+    }
+  },
+  {
     "ticker": "SMFT3",
     "empresa": "SMART FIT",
     "evento": "Call 4Q26",
@@ -1462,6 +1450,19 @@
     "visto_em": "2026-12-09T23:43:40Z",
     "extras": {
       "fonte": "RI"
+    }
+  },
+  {
+    "ticker": "LREN3",
+    "empresa": "LOJAS RENNER",
+    "evento": "Call 4Q26",
+    "data": "2027-03-05",
+    "hora": null,
+    "periodo": "",
+    "visto_em": "2026-12-31T00:05:29Z",
+    "extras": {
+      "fonte": "CVM",
+      "entregue": "2026-12-30 18:13:26"
     }
   },
   {
@@ -1997,7 +1998,7 @@
     "visto_em": "2026-12-03T20:47:06Z",
     "extras": {
       "fonte": "CVM",
-      "entregue": "2026-12-03 15:05:47"
+      "entregue": "2026-12-30 18:13:26"
     }
   },
   {
@@ -2519,7 +2520,7 @@
     "visto_em": "2026-12-03T20:47:06Z",
     "extras": {
       "fonte": "CVM",
-      "entregue": "2026-12-03 15:05:47"
+      "entregue": "2026-12-30 18:13:26"
     }
   },
   {
@@ -2887,7 +2888,7 @@
     "visto_em": "2026-12-03T20:47:06Z",
     "extras": {
       "fonte": "CVM",
-      "entregue": "2026-12-03 15:05:47"
+      "entregue": "2026-12-30 18:13:26"
     }
   },
   {
